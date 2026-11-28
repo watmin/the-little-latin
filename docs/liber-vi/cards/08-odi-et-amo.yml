@@ -1,0 +1,464 @@
+book: vi
+ch: 68
+page: liber-vi/08-odi-et-amo.md
+cards:
+- id: vi68-v-nescio-in-feet
+  type: vocab
+  la: nes-ci-o / sed fi-e / rī ‖ sen-ti-e / tex-cru-ci / or
+  en: 'Catullus 85.2 in feet: – ˘ ˘ / – ˘ ˘ / – ‖ – ˘ ˘ / – ˘ ˘ / ×'
+  ref: g-03
+- id: vi68-v-vivamus-mea-lesbia
+  type: vocab
+  la: Vīvāmus, mea Lesbi(a) atqu(e) amēmus
+  en: 'Catullus 5.1, a hendecasyllable: eleven syllables after two elisions'
+  ref: g-09
+- id: vi68-v-da-mi-basia-mille
+  type: vocab
+  la: Dā mī bāsia mīlle, deinde centum!
+  en: Give me a thousand kisses, then a hundred! (Catullus 5.7)
+  ref: g-14
+- id: vi68-v-pentameter
+  type: vocab
+  la: pentameter
+  en: '"the five-measure line": two halves of two and a half feet, – ˘˘ / – ˘˘ / – ‖ – ˘ ˘ / – ˘ ˘ / ×'
+  ref: g-03
+- id: vi68-v-middle-break
+  type: vocab
+  la: middle break
+  en: the word end between a pentameter's two halves, where the voice rests
+  ref: g-05
+- id: vi68-v-elegiac-couplet
+  type: vocab
+  la: elegiac couplet
+  en: '"the couplet": a hexameter followed by a pentameter (*elegī*)'
+  ref: g-07
+- id: vi68-v-hendecasyllable
+  type: vocab
+  la: hendecasyllable
+  en: '"the eleven-syllable line": × × / – ˘ ˘ / – ˘ / – ˘ / – ×'
+  ref: g-09
+- id: vi68-v-requiro
+  type: vocab
+  la: requīrō, requīrere, requīsīvī, requīsītum
+  en: look for; ask
+  ref: g-01
+- id: vi68-v-excrucio
+  type: vocab
+  la: excruciō, excruciāre, excruciāvī, excruciātum
+  en: torture, torment
+  ref: g-01
+- id: vi68-v-surripio
+  type: vocab
+  la: surripiō, surripere, surripuī, surreptum
+  en: snatch, steal
+  ref: g-04
+- id: vi68-v-cupido
+  type: vocab
+  la: Cupīdō, Cupīdinis
+  en: m. Cupid, the god of love
+  ref: g-04
+- id: vi68-v-basium
+  type: vocab
+  la: bāsium, bāsiī
+  en: n. kiss
+  ref: g-14
+- id: vi68-v-lepidus
+  type: vocab
+  la: lepidus, lepida, lepidum
+  en: charming, delightful
+  ref: g-10
+- id: vi68-v-libellus
+  type: vocab
+  la: libellus, libellī
+  en: m. little book
+  ref: g-10
+- id: vi68-v-rumor
+  type: vocab
+  la: rūmor, rūmōris
+  en: m. gossip, rumor
+  ref: g-10
+- id: vi68-v-severus
+  type: vocab
+  la: sevērus, sevēra, sevērum
+  en: strict, stern
+  ref: g-10
+- id: vi68-v-aestimo
+  type: vocab
+  la: aestimō, aestimāre, aestimāvī, aestimātum
+  en: value, rate
+  ref: g-14
+- id: vi68-f-01
+  type: forms
+  q: '*Ōdī et amō. quārē id faciam, fortasse requīris.*'
+  a: '"I hate and I love. Why I do this, perhaps you ask." (Catullus 85.1)'
+  ref: g-01
+- id: vi68-f-02
+  type: forms
+  q: '*Nescio, sed fierī sentiō et excrucior.*'
+  a: '"I don''t know, but I feel it happening, and I''m in torment." (Catullus 85.2)'
+  ref: g-01
+- id: vi68-f-03
+  type: forms
+  q: Why is *faciam* subjunctive in *quārē id faciam … requīris*?
+  a: It's a tucked-in (indirect) question after *requīris* (Chapter 53).
+  ref: g-01
+- id: vi68-f-04
+  type: forms
+  q: What is *fierī* in *fierī sentiō*?
+  a: '*Fīō*''s infinitive in reported speech after a verb of feeling: "I feel (that it) is happening."'
+  ref: g-01
+- id: vi68-f-05
+  type: forms
+  q: Elisions in *Ōdī et amō. quārē id faciam, fortasse requīris*?
+  a: 'Two: *Ōd(ī) et* and *quār(ē) id*. (*Faciam fortasse*: none; *f* is a consonant.)'
+  ref: g-02
+- id: vi68-f-06
+  type: forms
+  q: Scan Catullus 85.1.
+  a: '*Ō-de-ta / mō quā / rid fa-ci / am for / tas-se re / quī-ris*: 15 syllables, two spondees.'
+  ref: g-02
+- id: vi68-f-07
+  type: forms
+  q: Where's the main cut in Catullus 85.1?
+  a: 'In foot 3, right after its long: *quārē id ‖ faciam*.'
+  ref: g-02
+- id: vi68-f-08
+  type: forms
+  q: How many syllables in *Nescio, sed fierī sentiō et excrucior* after elision?
+  a: '**14** (one elision: *senti(ō) et*).'
+  ref: g-03
+- id: vi68-f-09
+  type: forms
+  q: Why can't Catullus 85.2 be a hexameter?
+  a: After its last dactyl, *tex-cru-ci*, only one syllable is left (*or*). A hexameter needs two (– ×).
+  ref: g-03
+- id: vi68-f-10
+  type: forms
+  q: Why is it *nescio*, short *o*, in Catullus 85.2?
+  a: The first foot *nes-ci-o* is a dactyl. Poets sometimes shortened a final *ō*; the word is still *nesciō*.
+  ref: g-03
+- id: vi68-f-11
+  type: forms
+  q: Why is the *i* of *fierī* short?
+  a: In *fīō* the *ī* goes short before *er* (A&G §604a.3).
+  ref: g-03
+- id: vi68-f-12
+  type: forms
+  q: What is a **pentameter**, and why the name?
+  a: '"The five-measure line": two halves of 2½ feet, 2½ + 2½ = 5 (Greek *pente*, five).'
+  ref: g-03
+- id: vi68-f-13
+  type: forms
+  q: '*Arma gravī numerō violentaque bella parābam / ēdere, māteriā conveniente modīs.*'
+  a: '"I was getting ready to put out arms and violent wars in a weighty rhythm, with the subject matter suiting the meter." (Ovid, *Amōrēs* 1.1.1–2)'
+  ref: g-04
+- id: vi68-f-14
+  type: forms
+  q: '*Pār erat īnferior versus—rīsisse Cupīdō / dīcitur atque ūnum surripuisse pedem.*'
+  a: '"The lower line was equal. Cupid, they say, laughed and stole one foot." (Ovid, *Amōrēs* 1.1.3–4)'
+  ref: g-04
+- id: vi68-f-15
+  type: forms
+  q: '*Ēdere* in Ovid: "eat"?'
+  a: 'No: *ēdō, ēdere* (long *ē*), put out, publish. *Edō*, short *e*, is "eat."'
+  ref: g-04
+- id: vi68-f-16
+  type: forms
+  q: Scan Ovid's *Arma gravī numerō violentaque bella parābam*.
+  a: '*Ar-ma gra / vī nu-me / rō vi-o / len-ta-que / bel-la pa / rā-bam*: 17, five dactyls.'
+  ref: g-04
+- id: vi68-f-17
+  type: forms
+  q: Scan *ēdere, māteriā conveniente modīs*.
+  a: '*ē-de-re / mā-te-ri / ā ‖ con-ve-ni / en-te mo / dīs*: 14, a pentameter.'
+  ref: g-04
+- id: vi68-f-18
+  type: forms
+  q: Which parts of the hexameter did Cupid "steal" to make a pentameter?
+  a: The second half of foot 3 and the second half of foot 6.
+  ref: g-04
+- id: vi68-f-19
+  type: forms
+  q: The Law of the Short Line?
+  a: 'A pentameter = a hexameter minus the second half of feet 3 and 6: – ˘˘ / – ˘˘ / – ‖ – ˘ ˘ / – ˘ ˘ / ×.'
+  ref: g-04
+- id: vi68-f-20
+  type: forms
+  q: May a pentameter's first half take spondees?
+  a: '**Yes**, in feet 1 and 2.'
+  ref: g-05
+- id: vi68-f-21
+  type: forms
+  q: May a pentameter's second half take spondees?
+  a: '**Never.** Always – ˘ ˘ / – ˘ ˘ / ×, seven syllables.'
+  ref: g-05
+- id: vi68-f-22
+  type: forms
+  q: What is the **middle break**?
+  a: The word end between a pentameter's two halves, where the voice rests. It falls between feet, not inside one.
+  ref: g-05
+- id: vi68-f-23
+  type: forms
+  q: How many claps in a pentameter?
+  a: '**Six**: one per foot and one on the single syllable that ends each half, with a rest at the middle break.'
+  ref: g-05
+- id: vi68-f-24
+  type: forms
+  q: The Law of the Middle Break?
+  a: 'Two halves split at a word end. First half – ˘˘ / – ˘˘ / –, spondees allowed; second half – ˘ ˘ / – ˘ ˘ / ×, always.'
+  ref: g-05
+- id: vi68-f-25
+  type: forms
+  q: A pentameter of all dactyls has how many syllables?
+  a: '**14** (7 + 7).'
+  ref: g-06
+- id: vi68-f-26
+  type: forms
+  q: The Law of Fourteen?
+  a: '14 = all dactyls; 13 = one spondee; 12 = two. The spondees are always in the first half.'
+  ref: g-06
+- id: vi68-f-27
+  type: forms
+  q: Scan *dīcitur atque ūnum surripuisse pedem*.
+  a: '*dī-ci-tu / rat qū / num ‖ sur-ri-pu / is-se pe / dem*: 13, one spondee (foot 2).'
+  ref: g-06
+- id: vi68-f-28
+  type: forms
+  q: The four steps for scanning a pentameter?
+  a: 'Swallow · count (14 minus the count = spondees) · mark the last seven syllables – ˘ ˘ / – ˘ ˘ / × · fill the first half: two feet and a long.'
+  ref: g-06
+- id: vi68-f-29
+  type: forms
+  q: What is an **elegiac couplet**?
+  a: A hexameter followed by a pentameter (*elegī*).
+  ref: g-07
+- id: vi68-f-30
+  type: forms
+  q: '*In the hexameter rises the fountain''s silvery column; / In the pentameter aye falling in melody back.* What''s the point?'
+  a: The long line rises, the short line falls back. (Coleridge after Schiller, quoted by Allen and Greenough.)
+  ref: g-07
+- id: vi68-f-31
+  type: forms
+  q: Where does a thought usually end in elegiacs?
+  a: At the end of the couplet, with the pentameter.
+  ref: g-07
+- id: vi68-f-32
+  type: forms
+  q: What did Romans write in elegiac couplets?
+  a: Letters, love poems, poems of mourning. Ovid's favorite; Catullus 65–116.
+  ref: g-07
+- id: vi68-f-33
+  type: forms
+  q: The Law of the Couplet?
+  a: An elegiac couplet is a hexameter followed by a pentameter; the long line rises, the short line falls, and the thought usually ends with the couplet.
+  ref: g-07
+- id: vi68-f-34
+  type: forms
+  q: '*Atque in perpetuum, frāter, avē atque valē.*'
+  a: '"And forever, brother, hail and farewell." (Catullus 101.10; Chapter 13)'
+  ref: g-08
+- id: vi68-f-35
+  type: forms
+  q: Scan *atque in perpetuum, frāter, avē atque valē*.
+  a: '*atqu(e) in*, *av(ē) atque*: *at-quin / per-pe-tu / um ‖ frā-te-ra / vat-que va / lē*. 13.'
+  ref: g-08
+- id: vi68-f-36
+  type: forms
+  q: Scan *sīc māternus avus dīxerat atque avia* (Catullus 84.6).
+  a: '*sīc mā / ter-nu-sa / vus ‖ dī-xe-ra / tat-qua-vi / a*: 13, spondee in foot 1.'
+  ref: g-08
+- id: vi68-f-37
+  type: forms
+  q: Why do beat and stress clash on the last word of *…avē atque valē*?
+  a: 'The last beat is on the last syllable (va-**lē**), but Latin never stresses the last syllable of a longer word (WA-lay).'
+  ref: g-08
+- id: vi68-f-38
+  type: forms
+  q: Count *Vīvāmus, mea Lesbia, atque amēmus*.
+  a: '**11**, after *Lesbi(a) atqu(e)*.'
+  ref: g-09
+- id: vi68-f-39
+  type: forms
+  q: What is a **hendecasyllable**?
+  a: '"The eleven-syllable line" (Greek *hendeka*, eleven), also called the Phalaecean: × × / – ˘ ˘ / – ˘ / – ˘ / – ×.'
+  ref: g-09
+- id: vi68-f-40
+  type: forms
+  q: Mark *Vī-vā-mus-me-a-Les-bi-at-qua-mē-mus* long and short.
+  a: – – – ˘ ˘ – ˘ – ˘ – ×
+  ref: g-09
+- id: vi68-f-41
+  type: forms
+  q: The first two syllables of a hendecasyllable?
+  a: Usually two longs in Catullus; sometimes long-short or short-long, never short-short. Mark them × ×.
+  ref: g-09
+- id: vi68-f-42
+  type: forms
+  q: The Law of Eleven?
+  a: 'Always eleven syllables: × × / – ˘ ˘ / – ˘ / – ˘ / – ×. Nothing swaps.'
+  ref: g-09
+- id: vi68-f-43
+  type: forms
+  q: '*Cui dōnō lepidum novum libellum?*'
+  a: '"To whom shall I give my charming new little book?" (Catullus 1.1)'
+  ref: g-10
+- id: vi68-f-44
+  type: forms
+  q: Scan *Cui dōnō lepidum novum libellum*.
+  a: '*cui dō / nō le-pi / dum no / vum li / bel-lum*: eleven (*cui* one syllable).'
+  ref: g-10
+- id: vi68-f-45
+  type: forms
+  q: Scan *rūmōrēsque senum sevēriōrum*.
+  a: '*rū-mō / rēs-que se / num se / vē-ri / ō-rum*: eleven, no elisions.'
+  ref: g-10
+- id: vi68-f-46
+  type: forms
+  q: Scan *Cēnābis bene, mī Fabulle, apud mē*.
+  a: '*Fabull(e) apud*: *cē-nā / bis be-ne / mī fa / bul-la / pud mē*. Eleven.'
+  ref: g-10
+- id: vi68-f-47
+  type: forms
+  q: A line has 13 or 14 syllables. Hexameter or pentameter?
+  a: 'Check the next-to-last syllable: long = hexameter (– ×), short = pentameter (˘ ˘ ×).'
+  ref: g-11
+- id: vi68-f-48
+  type: forms
+  q: In an elegiac poem, which line comes first, and how is it printed?
+  a: The hexameter, then the pentameter, which is usually indented.
+  ref: g-11
+- id: vi68-f-49
+  type: forms
+  q: 'Why doesn''t *Vīvāmus, mea Avia, atque amēmus* fit, though it has eleven syllables?'
+  a: The sixth syllable must be long (*Les*), but the *A* of *Avia* is short.
+  ref: g-13
+- id: vi68-f-50
+  type: forms
+  q: '*Nox est perpetua ūna dormienda* (with *nōbīs*): which construction?'
+  a: 'The must-be form with the dative doer (Chapter 62): "one never-ending night must be slept by us."'
+  ref: g-14
+- id: vi68-f-51
+  type: forms
+  q: Why *ūnius* with a short *i* in Catullus 5.3?
+  a: The dactyl *sū-ni-u* needs it short; the *ī* of *-īus* "may be made short in verse" (A&G §113c).
+  ref: g-14
+- id: vi68-f-52
+  type: forms
+  q: How many syllables is *deinde* in Catullus 5.7?
+  a: '**Two**, *dein-de*, with *ei* as one sound (like *dein*).'
+  ref: g-14
+- id: vi68-f-53
+  type: forms
+  q: Why *fēcerīmus*, long *ī*, in Catullus 5.10?
+  a: 'The pattern needs that syllable long; poets could use either length. Still future perfect: "when we will have made."'
+  ref: g-14
+- id: vi68-f-54
+  type: forms
+  q: '*Nē quis malus invidēre possit*: meaning?'
+  a: '"So that no bad man can put the evil eye on us": purpose (Chapter 51), *quis* = anyone after *nē*.'
+  ref: g-14
+- id: vi68-f-55
+  type: forms
+  q: Say *pentameter · hendecasyllabus · excrucior · fierī*.
+  a: pen-TA-me-ter · hen-de-ka-SÜL-la-bus · eks-KRU-ki-or · FI-e-ree.
+  ref: g-15
+- id: vi68-c-01
+  type: choose
+  q: Which is a pentameter's second half?
+  options:
+  - – ˘ ˘ / – ˘ ˘ / ×
+  - – – / – ˘ ˘ / ×
+  - – ˘ ˘ / – ×
+  a: – ˘ ˘ / – ˘ ˘ / ×
+  why: The second half never takes a spondee; – ˘ ˘ / – × is a hexameter's ending.
+  ref: g-05
+- id: vi68-c-02
+  type: choose
+  q: A line has 11 syllables after elision. What is it?
+  options:
+  - a hendecasyllable
+  - a pentameter
+  - a hexameter
+  a: a hendecasyllable
+  why: A pentameter has 12–14 syllables and a hexameter normally 13–17.
+  ref: g-11
+- id: vi68-c-03
+  type: choose
+  q: A pentameter has 13 syllables after elision. How many spondees, and where?
+  options:
+  - one, in the first half
+  - one, in the second half
+  - two, one in each half
+  a: one, in the first half
+  why: 14 minus 13 = one spondee, and only the first half takes spondees.
+  ref: g-06
+- id: vi68-c-04
+  type: choose
+  q: Which pair makes an elegiac couplet?
+  options:
+  - hexameter, then pentameter
+  - pentameter, then hexameter
+  - two hendecasyllables
+  a: hexameter, then pentameter
+  why: The long line comes first; the short line falls after it.
+  ref: g-07
+- id: vi68-c-05
+  type: choose
+  q: A 14-syllable line ends *…ex-cru-ci-or*. Which line?
+  options:
+  - a pentameter
+  - a hexameter
+  - a hendecasyllable
+  a: a pentameter
+  why: The next-to-last syllable, *ci*, is short; a hexameter needs it long (– ×).
+  ref: g-11
+- id: vi68-c-06
+  type: choose
+  q: Where must a word end in a pentameter?
+  options:
+  - after the first half's lone long
+  - inside the third foot
+  - after the first foot
+  a: after the first half's lone long
+  why: That's the middle break (A&G §616b), between the two halves.
+  ref: g-05
+- id: vi68-c-07
+  type: choose
+  q: 'In *Nescio, sed fierī…*, the final *o* of *nescio* is:'
+  options:
+  - short
+  - long
+  - swallowed
+  a: short
+  why: '*Nes-ci-o* is a dactyl; poets sometimes shortened that final *ō*. No vowel follows, so no elision.'
+  ref: g-03
+- id: vi68-e-01
+  type: error
+  q: 'Fix: "A pentameter is a hexameter with the last foot cut off."'
+  a: 'Half of foot 3 and half of foot 6 go: – ˘˘ / – ˘˘ / – ‖ – ˘ ˘ / – ˘ ˘ / ×.'
+  ref: g-12
+- id: vi68-e-02
+  type: error
+  q: 'Fix: "The second half of a pentameter may take a spondee."'
+  a: Never. Always – ˘ ˘ / – ˘ ˘ / ×.
+  ref: g-12
+- id: vi68-e-03
+  type: error
+  q: 'Fix: "The middle break can fall inside a word."'
+  a: A word always ends at the break (A&G §616b).
+  ref: g-12
+- id: vi68-e-04
+  type: error
+  q: 'Fix: *fierī* scanned *fī-e-rī*.'
+  a: '*fi-e-rī*: before *er* the *i* of *fīō* is short.'
+  ref: g-12
+- id: vi68-e-05
+  type: error
+  q: 'Fix: "A hendecasyllable can drop a syllable for a spondee."'
+  a: No. Always eleven; nothing swaps.
+  ref: g-12
+- id: vi68-e-06
+  type: error
+  q: 'Fix: "*Vīvāmus, mea Lesbia, atque amēmus* has thirteen syllables."'
+  a: Eleven, after *Lesbi(a) atqu(e)*.
+  ref: g-12
