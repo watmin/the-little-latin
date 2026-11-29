@@ -1,0 +1,479 @@
+book: vi
+ch: 70
+page: liber-vi/10-phaedrus-et-martialis.md
+cards:
+- id: vi70-v-qui-se-laudari
+  type: vocab
+  la: 'Quī sē laudārī gaudet verbīs subdolīs, ferē dat poenās turpī paenitentiā'
+  en: 'Whoever enjoys being praised with crafty words usually pays the penalty with shameful regret (Phaedrus 1.13.1–2)'
+  ref: g-02
+- id: vi70-v-non-amo-te
+  type: vocab
+  la: 'Nōn amo tē, Sabidī, nec possum dīcere quārē'
+  en: 'I don''t like you, Sabidius, and I can''t say why (Martial 1.32.1)'
+  ref: g-08
+- id: vi70-v-fable
+  type: vocab
+  la: 'fable'
+  en: '*fābula*: a short animal story that teaches a lesson'
+  ref: g-01
+- id: vi70-v-moral
+  type: vocab
+  la: 'moral'
+  en: 'a fable''s lesson, said in a line of its own'
+  ref: g-02
+- id: vi70-v-corvus
+  type: vocab
+  la: 'corvus, corvī'
+  en: 'm. crow, raven'
+  ref: g-03
+- id: vi70-v-subdolus
+  type: vocab
+  la: 'subdolus, subdola, subdolum'
+  en: 'crafty, sly'
+  ref: g-02
+- id: vi70-v-poenas-dare
+  type: vocab
+  la: 'poenās dare'
+  en: 'pay the penalty'
+  ref: g-02
+- id: vi70-v-paenitentia
+  type: vocab
+  la: 'paenitentia, paenitentiae'
+  en: 'f. regret'
+  ref: g-02
+- id: vi70-v-arbor
+  type: vocab
+  la: 'arbor, arboris'
+  en: 'f. tree'
+  ref: g-03
+- id: vi70-v-penna
+  type: vocab
+  la: 'penna, pennae'
+  en: 'f. feather; wing'
+  ref: g-04
+- id: vi70-v-decus
+  type: vocab
+  la: 'decus, decoris'
+  en: 'n. beauty, glory, honor'
+  ref: g-04
+- id: vi70-v-ales
+  type: vocab
+  la: 'āles, ālitis'
+  en: 'm./f. bird (poetic)'
+  ref: g-04
+- id: vi70-v-stultus
+  type: vocab
+  la: 'stultus, stulta, stultum'
+  en: 'foolish; as a noun, a fool'
+  ref: g-05
+- id: vi70-v-ostendo
+  type: vocab
+  la: 'ostendō, ostendere, ostendī, ostentum'
+  en: 'show'
+  ref: g-05
+- id: vi70-v-emitto
+  type: vocab
+  la: 'ēmittō, ēmittere, ēmīsī, ēmissum'
+  en: 'let go, drop; send out'
+  ref: g-05
+- id: vi70-v-rapio
+  type: vocab
+  la: 'rapiō, rapere, rapuī, raptum'
+  en: 'snatch, seize'
+  ref: g-05
+- id: vi70-v-demum
+  type: vocab
+  la: 'dēmum'
+  en: 'at last; *tunc dēmum*, only then'
+  ref: g-05
+- id: vi70-v-decipio
+  type: vocab
+  la: 'dēcipiō, dēcipere, dēcēpī, dēceptum'
+  en: 'trick, deceive'
+  ref: g-05
+- id: vi70-v-nuper
+  type: vocab
+  la: 'nūper'
+  en: 'recently, lately'
+  ref: g-09
+- id: vi70-v-recito
+  type: vocab
+  la: 'recitō, recitāre, recitāvī, recitātum'
+  en: 'read aloud, recite'
+  ref: g-09
+- id: vi70-f-01
+  type: forms
+  q: 'Who was Phaedrus?'
+  a: 'A Roman poet of the early first century AD, a freed slave of Augustus (*Augustī lībertus*), who wrote five books of fables in verse.'
+  ref: g-01
+- id: vi70-f-02
+  type: forms
+  q: 'Who was Aesop?'
+  a: 'A Greek storyteller, said to have been a slave, credited with hundreds of animal fables. Phaedrus retold many of them in Latin verse.'
+  ref: g-01
+- id: vi70-f-03
+  type: forms
+  q: '*Aesōpus auctor quam māteriam repperit, / hanc ego polīvī versibus sēnāriīs.* Translate.'
+  a: '"The material that Aesop, its inventor, found, I have polished in verse (in senarii)."'
+  ref: g-01
+- id: vi70-f-04
+  type: forms
+  q: '*quam māteriam … hanc*: what''s the order?'
+  a: 'The relative clause comes first with its noun inside it (*quam māteriam*); *hanc* picks it up in the main clause.'
+  ref: g-01
+- id: vi70-f-05
+  type: forms
+  q: '*Duplex libellī dōs est: quod rīsum movet / et quod prūdentī vītam cōnsiliō monet.* Translate.'
+  a: '"The little book''s gift is double: it makes you laugh, and it guides your life with wise advice."'
+  ref: g-01
+- id: vi70-f-06
+  type: forms
+  q: '*Quī sē laudārī gaudet…*: who is *quī*?'
+  a: '"(The one) who," "whoever": no noun before it, as in Chapter 69''s *quī X legiōnis aquilam gerēbat*.'
+  ref: g-02
+- id: vi70-f-07
+  type: forms
+  q: '*sē laudārī gaudet*: construction and meaning?'
+  a: 'Accusative and infinitive after a verb of feeling: "is glad that he is praised," "enjoys being praised." *Laudārī* is passive.'
+  ref: g-02
+- id: vi70-f-08
+  type: forms
+  q: '*ferē dat poenās turpī paenitentiā.* Translate.'
+  a: '"usually pays the penalty with shameful regret." *Poenās dare*: pay the penalty.'
+  ref: g-02
+- id: vi70-f-09
+  type: forms
+  q: 'The Law of the Moral?'
+  a: 'A fable says its lesson in a line of its own, at the start or the end (Phaedrus often puts it first). Read the moral first; then watch the story prove it.'
+  ref: g-02
+- id: vi70-f-10
+  type: forms
+  q: '*Cum dē fenestrā corvus raptum cāseum / comēsse vellet…* Translate.'
+  a: '"When a crow wanted to eat up a cheese snatched from a window…" *Raptum*: snatched; *comēsse* = *comedere*.'
+  ref: g-03
+- id: vi70-f-11
+  type: forms
+  q: '*comēsse*?'
+  a: 'Another form of *comedere*, "to eat up," built like Chapter 4''s *ēsse*, "to eat."'
+  ref: g-03
+- id: vi70-f-12
+  type: forms
+  q: '*celsā residēns arbore*: pair the words and translate.'
+  a: '*Celsā … arbore*, a split pair around *residēns*: "sitting high in a tree." No *in*: poets often drop it.'
+  ref: g-03
+- id: vi70-f-13
+  type: forms
+  q: '*vulpēs hunc vīdit, deinde sīc coepit loquī.* Who is *hunc*? Translate.'
+  a: 'The crow. "The fox saw him, then began to speak like this."'
+  ref: g-03
+- id: vi70-f-14
+  type: forms
+  q: '*Ō quī tuārum, corve, pennārum est nitor!* Translate.'
+  a: '"Oh, what a gleam your feathers have, crow!" *Quī* exclaims "what a…!"; *tuārum … pennārum* is a split pair.'
+  ref: g-04
+- id: vi70-f-15
+  type: forms
+  q: '*Quantum decoris corpore et vultū geris!* Translate.'
+  a: '"How much beauty you carry in your body and your face!" *Quantum decoris*: Law of the Part.'
+  ref: g-04
+- id: vi70-f-16
+  type: forms
+  q: '*Sī vōcem habērēs, nūlla prior āles foret.* Translate; which "if"?'
+  a: '"If you had a voice, no bird would be better." A not-really if; *foret* = *esset*.'
+  ref: g-04
+- id: vi70-f-17
+  type: forms
+  q: 'What is the fox''s line 8 really saying to the crow?'
+  a: '"You don''t have a voice": the not-really if says it isn''t so. It''s bait to make him sing.'
+  ref: g-04
+- id: vi70-f-18
+  type: forms
+  q: '*foret*?'
+  a: 'An old short form of *esset*, "would be," liked by poets.'
+  ref: g-04
+- id: vi70-f-19
+  type: forms
+  q: 'Why is Phaedrus''s fox "she"?'
+  a: '*Vulpēs* is feminine (Chapter 15): *dolōsa vulpēs*.'
+  ref: g-04
+- id: vi70-f-20
+  type: forms
+  q: '*At ille stultus, dum vult vōcem ostendere…* Translate; why present *vult*?'
+  a: '"But the fool, while he wants to show off his voice…" *Dum* "while" keeps the present even in a past story (Chapter 59).'
+  ref: g-05
+- id: vi70-f-21
+  type: forms
+  q: '*ēmīsit ōre cāseum*. Translate; case of *ōre*?'
+  a: '"He let the cheese drop from his mouth." *Ōre*: the "from" ablative.'
+  ref: g-05
+- id: vi70-f-22
+  type: forms
+  q: '*quem celeriter / dolōsa vulpēs avidīs rapuit dentibus.* Translate.'
+  a: '"which the tricky fox quickly snatched with her greedy teeth." *Quem* = the cheese.'
+  ref: g-05
+- id: vi70-f-23
+  type: forms
+  q: '*Tunc dēmum ingemuit corvī dēceptus stupor.* Word for word, then good English.'
+  a: '"Then at last groaned the crow''s tricked stupidity" = "Only then did the stupid crow groan, tricked."'
+  ref: g-05
+- id: vi70-f-24
+  type: forms
+  q: 'In the fable, what was the crow''s "late, shameful" penalty?'
+  a: 'He lost the cheese and groaned in regret, *tunc dēmum*, only after it was too late.'
+  ref: g-05
+- id: vi70-f-25
+  type: forms
+  q: 'The shape of Phaedrus 1.13?'
+  a: 'Moral (1–2), scene (3–5), the fox''s speech (6–8), the fall (9–12).'
+  ref: g-06
+- id: vi70-f-26
+  type: forms
+  q: 'Three split pairs in Phaedrus 1.13?'
+  a: '*celsā … arbore* · *tuārum … pennārum* · *avidīs … dentibus*.'
+  ref: g-06
+- id: vi70-f-27
+  type: forms
+  q: 'Why does the Latin Library''s text of Phaedrus 1.13 differ from Perseus''s?'
+  a: 'Phaedrus survives in only a few manuscripts that disagree, and editors choose differently. Say which text you read.'
+  ref: g-06
+- id: vi70-f-28
+  type: forms
+  q: '*Āmittit meritō proprium quī aliēnum adpetit.* Translate.'
+  a: '"He rightly loses his own who reaches for another''s." (Phaedrus 1.4.1: the moral, first.)'
+  ref: g-07
+- id: vi70-f-29
+  type: forms
+  q: '*Canis per flūmen carnem cum ferret natāns.* Translate; where is *cum*?'
+  a: '"While a dog was carrying meat across a river, swimming." *Cum* is tucked in fourth: poets move it inside its clause.'
+  ref: g-07
+- id: vi70-f-30
+  type: forms
+  q: '*lymphārum in speculō vīdit simulācrum suum.* Translate.'
+  a: '"He saw his own image in the mirror of the waters."'
+  ref: g-07
+- id: vi70-f-31
+  type: forms
+  q: '*aliamque praedam ab alterō ferrī putāns.* Translate.'
+  a: '"and thinking that other prey was being carried by another (dog)." *Putāns* + accusative and infinitive.'
+  ref: g-07
+- id: vi70-f-32
+  type: forms
+  q: '*et quem tenēbat ōre dīmīsit cibum, / nec quem petēbat potuit adeō adtingere.* Translate.'
+  a: '"(His greed) both let go the food it held in its mouth and could not even reach the food it was going for."'
+  ref: g-07
+- id: vi70-f-33
+  type: forms
+  q: 'What do the crow and the dog have in common?'
+  a: 'Each is tricked (*dēceptus*, *dēcepta*) and drops food from his mouth; each ends as a quality (stupidity, greed).'
+  ref: g-07
+- id: vi70-f-34
+  type: forms
+  q: 'Who was Martial?'
+  a: 'Marcus Valerius Martialis (about AD 40–104), from Bilbilis in Spain, who lived in Rome and wrote twelve books of epigrams (plus three smaller ones).'
+  ref: g-08
+- id: vi70-f-35
+  type: forms
+  q: '*hoc tantum possum dīcere, nōn amo tē.* Translate; where is the sting?'
+  a: '"This alone I can say: I don''t like you." He promised a reason and gave back the complaint.'
+  ref: g-08
+- id: vi70-f-36
+  type: forms
+  q: '*Sabidī*: what form?'
+  a: 'Vocative of *Sabidius*: *-ius* → *-ī*, like *fīlī*.'
+  ref: g-08
+- id: vi70-f-37
+  type: forms
+  q: 'Why does Martial 1.32 print *amo*, not *amō*?'
+  a: 'In his verse the final *-ō* counts short: *Nōn a-mo* is a dactyl (like Catullus''s *nescio*).'
+  ref: g-08
+- id: vi70-f-38
+  type: forms
+  q: 'Who turned Martial 1.32 into "I do not love thee, Doctor Fell"?'
+  a: 'Tom Brown, an Oxford student, about 1680, about his dean, Dr. John Fell.'
+  ref: g-08
+- id: vi70-f-39
+  type: forms
+  q: 'The Law of the Target?'
+  a: 'An epigram usually names its target in the vocative (*Sabidī, Postume, Fīdentīne, Line*). Find the target first.'
+  ref: g-08
+- id: vi70-f-40
+  type: forms
+  q: '*Nūper erat medicus, nunc est vispillō Diaulus: / quod vispillō facit, fēcerat et medicus.* Translate; the sting?'
+  a: '"Diaulus was a doctor lately; now he''s an undertaker: what he does as undertaker, he had done as a doctor too." As a doctor he sent people to the grave.'
+  ref: g-09
+- id: vi70-f-41
+  type: forms
+  q: '*Versiculōs in mē narrātur scrībere Cinna: / nōn scrībit, cuius carmina nēmō legit.* Translate.'
+  a: '"Cinna is said to be writing little verses against me: a man whose poems nobody reads isn''t writing."'
+  ref: g-09
+- id: vi70-f-42
+  type: forms
+  q: '*Quem recitās meus est, ō Fīdentīne, libellus: / sed male cum recitās, incipit esse tuus.* Translate.'
+  a: '"The little book you''re reciting is mine, Fidentinus: but when you recite it badly, it begins to be yours."'
+  ref: g-09
+- id: vi70-f-43
+  type: forms
+  q: '*Quid mihi reddat ager quaeris, Line, Nōmentānus? / Hoc mihi reddit ager: tē, Line, nōn videō.* Translate.'
+  a: '"You ask, Linus, what my farm at Nomentum gives me? This is what my farm gives me: I don''t see you, Linus."'
+  ref: g-09
+- id: vi70-f-44
+  type: forms
+  q: '*Quid mihi reddat ager quaeris*: why *reddat*?'
+  a: 'Reported question after *quaeris* (Chapter 53): "you ask what my farm yields me."'
+  ref: g-09
+- id: vi70-f-45
+  type: forms
+  q: 'The sting word in 1.47, 3.9, 1.38, 2.38?'
+  a: '*medicus* · *legit* (nobody reads) · *tuus* · *nōn videō*.'
+  ref: g-09
+- id: vi70-f-46
+  type: forms
+  q: 'The Law of the Sting?'
+  a: 'An epigram sets up in its first line and stings in its last words, often with a word in two senses or an answer you didn''t expect. Hold your verdict to the end.'
+  ref: g-09
+- id: vi70-f-47
+  type: forms
+  q: 'Lectiō: why does Quintus''s fox trick fail on Grandma?'
+  a: 'She holds the key in her hand, not in her mouth: *Nōn sum corvus!*'
+  ref: g-11
+- id: vi70-f-48
+  type: forms
+  q: '*os in ōre ferēns*: the joke?'
+  a: '*Os, ossis* (short o) bone, inside *ōre* from *ōs, ōris* (long o) mouth: "a bone in his mouth."'
+  ref: g-11
+- id: vi70-f-49
+  type: forms
+  q: 'Cornelia''s epigram: *Laudās Aviam, Quīnte, … cāseum amās.* Target and sting?'
+  a: 'Target *Quīnte* (vocative); sting *cāseum amās*, the real reason for the praise.'
+  ref: g-11
+- id: vi70-f-50
+  type: forms
+  q: '*Hic est quem legis ille, quem requīris, / tōtō nōtus in orbe Mārtiālis.* Translate; whose Law?'
+  a: '"Here he is, the one you''re reading, the one you''re looking for, Martial, known all over the world." He names himself in the third person, like Caesar.'
+  ref: g-12
+- id: vi70-f-51
+  type: forms
+  q: '*argūtīs epigrammatōn libellīs*: meaning, and what is *epigrammatōn*?'
+  a: '"(known) for his witty little books of epigrams." *Epigrammatōn*: Greek genitive plural, Latin *epigrammatum*.'
+  ref: g-12
+- id: vi70-f-52
+  type: forms
+  q: '*cui, lēctor studiōse, quod dedistī / vīventī decus atque sentientī, / rārī post cinerēs habent poētae.* Translate.'
+  a: '"to him, devoted reader, the glory you have given while he''s alive and can feel it, few poets have after they''re ashes."'
+  ref: g-12
+- id: vi70-f-53
+  type: forms
+  q: '*quod dedistī … decus*: where is the noun of *quod*?'
+  a: '*Decus*, after the verb in the next line: "the glory that you have given." The relative clause wraps its noun.'
+  ref: g-12
+- id: vi70-f-54
+  type: forms
+  q: 'Martial 1.1 is in which line? Count *Hic est quem legis ille, quem requīris*.'
+  a: 'Eleven syllables: hendecasyllables, Chapter 68''s Law of Eleven.'
+  ref: g-12
+- id: vi70-f-55
+  type: forms
+  q: '*Phaedrus · Mārtiālis · Sabidī · epigrammatōn*: say them.'
+  a: 'PAI-drus · mahr-ti-AH-lis · SA-bi-dee · e-pi-GRAM-ma-tohn.'
+  ref: g-13
+- id: vi70-c-01
+  type: choose
+  q: '*Quī sē laudārī gaudet*: who enjoys what?'
+  options:
+  - he enjoys being praised
+  - he enjoys praising himself
+  - he enjoys praising others
+  a: 'he enjoys being praised'
+  why: '*Laudārī* is the passive infinitive: "to be praised."'
+  ref: g-02
+- id: vi70-c-02
+  type: choose
+  q: '*raptum cāseum*: what is *raptum*?'
+  options:
+  - perfect passive participle, "snatched"
+  - supine, "to snatch"
+  - perfect active, "he snatched"
+  a: 'perfect passive participle, "snatched"'
+  why: 'It agrees with *cāseum*: "the snatched cheese."'
+  ref: g-03
+- id: vi70-c-03
+  type: choose
+  q: '*Sī vōcem habērēs, nūlla prior āles foret*: which "if"?'
+  options:
+  - not really so, now
+  - simple fact
+  - will-if, future
+  a: 'not really so, now'
+  why: 'Imperfect subjunctive in both halves: the not-really if, about now.'
+  ref: g-04
+- id: vi70-c-04
+  type: choose
+  q: '*quem celeriter … rapuit*: *quem* is…'
+  options:
+  - the cheese
+  - the crow
+  - the fox
+  a: 'the cheese'
+  why: 'Masculine singular, picking up *cāseum*, the noun just before.'
+  ref: g-05
+- id: vi70-c-05
+  type: choose
+  q: '*Sabidī* in *Nōn amo tē, Sabidī*: what case?'
+  options:
+  - vocative
+  - genitive
+  - dative
+  a: 'vocative'
+  why: 'He is being talked to: *-ius* → *-ī* (the Law of the Target).'
+  ref: g-08
+- id: vi70-c-06
+  type: choose
+  q: 'Martial 2.38: what does Martial''s farm "yield" him?'
+  options:
+  - not seeing Linus
+  - wine and grain
+  - nothing at all
+  a: 'not seeing Linus'
+  why: '*Hoc mihi reddit ager: tē, Line, nōn videō.* The sting is the answer you didn''t expect.'
+  ref: g-09
+- id: vi70-c-07
+  type: choose
+  q: 'Martial 1.1: what does Martial have that few poets get even after death?'
+  options:
+  - glory while he's alive
+  - a farm at Nomentum
+  - a long life
+  a: 'glory while he''s alive'
+  why: '*rārī post cinerēs habent poētae*: the glory his reader gave him *vīventī … atque sentientī*.'
+  ref: g-12
+- id: vi70-e-01
+  type: error
+  q: 'Fix: "*Quī sē laudārī gaudet*: who is glad to praise himself."'
+  a: '*Laudārī* is passive: "who is glad to be praised."'
+  ref: g-10
+- id: vi70-e-02
+  type: error
+  q: 'Fix: "*dolōsa vulpēs*: the fox is a he."'
+  a: '*Vulpēs* is feminine, and so is *dolōsa*: Phaedrus''s fox is a she.'
+  ref: g-10
+- id: vi70-e-03
+  type: error
+  q: 'Fix: "*Sī vōcem habērēs*: if you have a voice."'
+  a: 'Not-really if: "if you had a voice" (and you don''t).'
+  ref: g-10
+- id: vi70-e-04
+  type: error
+  q: 'Fix: "*quem celeriter … rapuit*: the fox snatched the crow."'
+  a: '*Quem* is the cheese: the fox got the cheese.'
+  ref: g-10
+- id: vi70-e-05
+  type: error
+  q: 'Fix: "*Sabidī*: of Sabidius."'
+  a: 'Vocative: Sabidius is being talked to. The genitive would be *Sabidiī*.'
+  ref: g-10
+- id: vi70-e-06
+  type: error
+  q: 'Fix: "*Quem recitās meus est … libellus*: whom you recite is my little book."'
+  a: '*Libellus* is the noun of *quem*: "the little book that you recite is mine."'
+  ref: g-10
