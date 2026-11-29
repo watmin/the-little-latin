@@ -1,0 +1,474 @@
+book: vi
+ch: 69
+page: liber-vi/09-caesar.md
+cards:
+- id: vi69-v-gallia-est-omnis
+  type: vocab
+  la: 'Gallia est omnis dīvīsa in partēs trēs'
+  en: 'Gaul, as a whole, is divided into three parts (Caesar, *Gallic War* 1.1.1)'
+  ref: g-02
+- id: vi69-v-qua-de-causa
+  type: vocab
+  la: 'Quā dē causā'
+  en: 'for this reason (pointing back); with a question mark, "for what reason?"'
+  ref: g-06
+- id: vi69-v-commentarii
+  type: vocab
+  la: 'commentāriī'
+  en: 'Caesar''s "notes": his reports of his wars'
+  ref: g-01
+- id: vi69-v-pointing-back-relative
+  type: vocab
+  la: 'pointing-back relative'
+  en: 'a *quī, quae, quod* word that starts a sentence and points back to the one before (old books: connecting relative)'
+  ref: g-06
+- id: vi69-v-incolo
+  type: vocab
+  la: 'incolō, incolere, incoluī'
+  en: 'live in, inhabit'
+  ref: g-02
+- id: vi69-v-institutum
+  type: vocab
+  la: 'īnstitūtum, īnstitūtī'
+  en: 'n. custom'
+  ref: g-03
+- id: vi69-v-differo
+  type: vocab
+  la: 'differō, differre, distulī, dīlātum'
+  en: 'differ; put off'
+  ref: g-03
+- id: vi69-v-flumen
+  type: vocab
+  la: 'flūmen, flūminis'
+  en: 'n. river'
+  ref: g-03
+- id: vi69-v-propterea-quod
+  type: vocab
+  la: 'proptereā quod'
+  en: 'because'
+  ref: g-04
+- id: vi69-v-humanitas
+  type: vocab
+  la: 'hūmānitās, hūmānitātis'
+  en: 'f. refinement, civilization'
+  ref: g-04
+- id: vi69-v-provincia
+  type: vocab
+  la: 'prōvincia, prōvinciae'
+  en: 'f. province; *the* Province (southern Gaul, Provence)'
+  ref: g-04
+- id: vi69-v-contendo
+  type: vocab
+  la: 'contendō, contendere, contendī, contentum'
+  en: 'fight, compete; hurry'
+  ref: g-06
+- id: vi69-v-praecedo
+  type: vocab
+  la: 'praecēdō, praecēdere, praecessī, praecessum'
+  en: 'go ahead of; outdo'
+  ref: g-06
+- id: vi69-v-fines
+  type: vocab
+  la: 'fīnēs, fīnium'
+  en: 'm. pl. borders, territory'
+  ref: g-06
+- id: vi69-v-septentriones
+  type: vocab
+  la: 'septentriōnēs, septentriōnum'
+  en: 'm. pl. the north (literally "seven plow-oxen," the Big Dipper)'
+  ref: g-07
+- id: vi69-v-aquila
+  type: vocab
+  la: 'aquila, aquilae'
+  en: 'f. eagle; a legion''s eagle standard'
+  ref: g-11
+- id: vi69-v-desilio
+  type: vocab
+  la: 'dēsiliō, dēsilīre, dēsiluī, dēsultum'
+  en: 'jump down'
+  ref: g-11
+- id: vi69-f-01
+  type: forms
+  q: 'Who wrote the *Gallic War*, about which years, and in how many books?'
+  a: 'Gaius Julius Caesar, about his wars in Gaul, 58–52 BC, in seven books (his officer Hirtius added an eighth).'
+  ref: g-01
+- id: vi69-f-02
+  type: forms
+  q: 'What did Caesar call his war books, and what does the word mean?'
+  a: '*Commentāriī*: notes, a notebook. Plain reports, as if raw material for a historian.'
+  ref: g-01
+- id: vi69-f-03
+  type: forms
+  q: 'Cicero on Caesar''s *commentāriī*: *nūdī … rēctī et venustī*?'
+  a: '"Bare, straight, and graceful," every ornament stripped off like a garment (*Brutus* 262).'
+  ref: g-01
+- id: vi69-f-04
+  type: forms
+  q: '"*Gallic War* 1.1.3": what are the three numbers?'
+  a: 'Book 1, chapter 1, section 3 (chapter and section numbers are modern).'
+  ref: g-01
+- id: vi69-f-05
+  type: forms
+  q: 'The Law of Caesar''s Name?'
+  a: 'Caesar writes about himself as *Caesar*, in the third person, never "I." *Nostrī* = the Romans; *nostra* (*lingua*) = Latin.'
+  ref: g-01
+- id: vi69-f-06
+  type: forms
+  q: '*Caesarī cum id nūntiātum esset … mātūrat ab urbe proficīscī.* Who is "Caesar"?'
+  a: 'The author himself: "when it was reported **to Caesar**, he hurries to set out from Rome." Third person.'
+  ref: g-01
+- id: vi69-f-07
+  type: forms
+  q: '*Gallia est omnis dīvīsa in partēs trēs.* Translate; what is *dīvīsa*?'
+  a: '"Gaul, as a whole, is divided into three parts." Perfect passive participle with *est*, agreeing with *Gallia*.'
+  ref: g-02
+- id: vi69-f-08
+  type: forms
+  q: '*…quārum ūnam incolunt Belgae…*: what is *quārum*, and why that form?'
+  a: '"Of which": the parts (feminine plural), genitive of the whole (Law of the Part).'
+  ref: g-02
+- id: vi69-f-09
+  type: forms
+  q: '*quārum ūnam incolunt Belgae, aliam Aquītānī.* Translate.'
+  a: '"Of which the Belgians live in one, the Aquitanians (live in) another."'
+  ref: g-02
+- id: vi69-f-10
+  type: forms
+  q: '*tertiam quī ipsōrum linguā Celtae, nostrā Gallī appellantur.* Translate.'
+  a: '"(In) the third, those who in their own language are called Celts, in ours Gauls."'
+  ref: g-02
+- id: vi69-f-11
+  type: forms
+  q: 'Why are *Celtae* and *Gallī* nominative after *appellantur*?'
+  a: '"Is called" takes the same case on both sides, like *est*: they are what the people are called.'
+  ref: g-02
+- id: vi69-f-12
+  type: forms
+  q: 'The Law of the Shared Verb?'
+  a: 'One verb can serve several pieces; when a piece has no verb, borrow the last one: *ūnam incolunt Belgae, aliam Aquītānī (incolunt)*.'
+  ref: g-02
+- id: vi69-f-13
+  type: forms
+  q: '*Hī omnēs linguā, īnstitūtīs, lēgibus inter sē differunt.* Translate; which ablatives?'
+  a: '"All these differ from one another in language, customs, and laws." Three ablatives of respect.'
+  ref: g-03
+- id: vi69-f-14
+  type: forms
+  q: '*Gallōs ab Aquītānīs Garumna flūmen, ā Belgīs Mātrona et Sēquana dīvidit.* Translate.'
+  a: '"The river Garonne divides the Gauls from the Aquitanians, the Marne and the Seine (divide them) from the Belgians."'
+  ref: g-03
+- id: vi69-f-15
+  type: forms
+  q: '*Garumna flūmen*: what is *flūmen* doing?'
+  a: 'A label in the same case: "the Garonne, the river" = "the river Garonne."'
+  ref: g-03
+- id: vi69-f-16
+  type: forms
+  q: '*Mātrona et Sēquana … dīvidit*: why a singular verb?'
+  a: 'The two rivers make one boundary line; and the same *dīvidit* also serves *Garumna*, one river.'
+  ref: g-03
+- id: vi69-f-17
+  type: forms
+  q: '*Hōrum omnium fortissimī sunt Belgae.* Translate; what case is *hōrum omnium*?'
+  a: '"Of all these, the bravest are the Belgians." Genitive of the whole.'
+  ref: g-04
+- id: vi69-f-18
+  type: forms
+  q: 'What is "the Province" (*prōvincia*) in Caesar?'
+  a: 'Rome''s old province in southern Gaul by the Mediterranean (Gallia Narbonensis), today Provence.'
+  ref: g-04
+- id: vi69-f-19
+  type: forms
+  q: '*proptereā quod ā cultū atque hūmānitāte prōvinciae longissimē absunt.* Translate.'
+  a: '"Because they are farthest away from the way of life and refinement of the Province."'
+  ref: g-04
+- id: vi69-f-20
+  type: forms
+  q: '*minimēque ad eōs mercātōrēs saepe commeant.* Translate.'
+  a: '"And traders very seldom travel to them." (*Minimē … saepe*: least often.)'
+  ref: g-04
+- id: vi69-f-21
+  type: forms
+  q: '*ea quae ad effēminandōs animōs pertinent important.* Translate; which Liber VI form?'
+  a: '"(They) bring in the things that tend to soften courage." *Ad* + gerundive (Chapter 62).'
+  ref: g-04
+- id: vi69-f-22
+  type: forms
+  q: '*proximīque sunt Germānīs*: why *Germānīs*?'
+  a: 'Dative with an adjective: "nearest **to** the Germans."'
+  ref: g-04
+- id: vi69-f-23
+  type: forms
+  q: '*quī trāns Rhēnum incolunt, quibuscum continenter bellum gerunt.* Translate.'
+  a: '"Who live across the Rhine, with whom they are constantly at war." (*Quibuscum* = *cum quibus*.)'
+  ref: g-04
+- id: vi69-f-24
+  type: forms
+  q: 'The Law of the Waiting Verb?'
+  a: 'In Caesar the verb usually closes its clause. Read the pieces in order, keep each case in mind, and let the verb tie them together.'
+  ref: g-04
+- id: vi69-f-25
+  type: forms
+  q: 'Reading Caesar in four steps?'
+  a: '(1) Find the verbs. (2) Read left to right, noting cases. (3) Borrow any shared verb. (4) Then put it into English.'
+  ref: g-04
+- id: vi69-f-26
+  type: forms
+  q: 'Caesar''s two kinds of reason for the Belgians'' courage?'
+  a: 'Far from softness (far from the Province, few traders, no luxuries) and always fighting (next to the Germans).'
+  ref: g-05
+- id: vi69-f-27
+  type: forms
+  q: '*proptereā quod … absunt, … commeant … important, … sunt*: how many verbs does the one *quod* rule?'
+  a: 'All four. One "because" covers the whole chain.'
+  ref: g-05
+- id: vi69-f-28
+  type: forms
+  q: 'Who are the Germans (*Germānī*) to Caesar in 1.1?'
+  a: 'The peoples across (east of) the Rhine, seen from Gaul.'
+  ref: g-05
+- id: vi69-f-29
+  type: forms
+  q: '*Quā dē causā Helvētiī quoque reliquōs Gallōs virtūte praecēdunt.* Translate.'
+  a: '"For this reason the Helvetians too outdo the rest of the Gauls in courage."'
+  ref: g-06
+- id: vi69-f-30
+  type: forms
+  q: '*Quā dē causā* without a question mark: what does *quā* do?'
+  a: 'It points back to the reason just given: "for which reason" = "for this reason" (A&G §308f).'
+  ref: g-06
+- id: vi69-f-31
+  type: forms
+  q: 'The Law of Pointing Back?'
+  a: 'A *quī, quae, quod* word at the start of a sentence points back to the one before: say "this," not "which" (*Quae cum ita sint*, since this is so).'
+  ref: g-06
+- id: vi69-f-32
+  type: forms
+  q: '*Helvētiī quoque*: "the Helvetians too," as well as whom?'
+  a: 'The Belgians. *Quoque* follows the word it adds.'
+  ref: g-06
+- id: vi69-f-33
+  type: forms
+  q: '*quod ferē cotīdiānīs proeliīs cum Germānīs contendunt.* Translate.'
+  a: '"Because they fight with the Germans in almost daily battles." (*Proeliīs*: means.)'
+  ref: g-06
+- id: vi69-f-34
+  type: forms
+  q: '*cum aut suīs fīnibus eōs prohibent aut ipsī in eōrum fīnibus bellum gerunt.* Translate.'
+  a: '"When they either keep them out of their own territory or themselves wage war in theirs."'
+  ref: g-06
+- id: vi69-f-35
+  type: forms
+  q: 'In 1.1.4, *suīs, ipsī* vs *eōs, eōrum*: who''s who?'
+  a: '*Suīs, ipsī* = the Helvetians (the subject); *eōs, eōrum* = the Germans (others).'
+  ref: g-06
+- id: vi69-f-36
+  type: forms
+  q: '*Eōrum ūna pars, quam Gallōs obtinēre dictum est.* Translate.'
+  a: '"One part of them (the Gauls as a whole), which, as has been said, the Gauls hold."'
+  ref: g-07
+- id: vi69-f-37
+  type: forms
+  q: '*quam Gallōs obtinēre dictum est*: what is *quam*, and what is *Gallōs*?'
+  a: '*Quam* (the part) is the object of *obtinēre*; *Gallōs* is its subject in reported speech after *dictum est*.'
+  ref: g-07
+- id: vi69-f-38
+  type: forms
+  q: '*continētur Garumnā flūmine, Ōceanō, fīnibus Belgārum.* Translate.'
+  a: '"It is bounded by the river Garonne, the Ocean, and the territory of the Belgians."'
+  ref: g-07
+- id: vi69-f-39
+  type: forms
+  q: '*attingit etiam ab Sēquanīs et Helvētiīs flūmen Rhēnum*: what does *ab Sēquanīs* mean here?'
+  a: '"On the side of the Sequani": it reaches the Rhine on the Sequani''s and Helvetians'' side.'
+  ref: g-07
+- id: vi69-f-40
+  type: forms
+  q: 'Why do *septentriōnēs* ("seven plow-oxen") mean the north?'
+  a: 'The seven stars of the Big Dipper, seen as a team of oxen, turn around the North Pole.'
+  ref: g-07
+- id: vi69-f-41
+  type: forms
+  q: '*Belgae ab extrēmīs Galliae fīnibus oriuntur.* Translate.'
+  a: '"The Belgians begin at the farthest borders of Gaul." (*Oriuntur*: deponent.)'
+  ref: g-07
+- id: vi69-f-42
+  type: forms
+  q: '*spectant in septentriōnem et orientem sōlem*: which way do they face?'
+  a: 'North and the rising sun (east): northeast.'
+  ref: g-07
+- id: vi69-f-43
+  type: forms
+  q: '*occāsus sōlis*: which direction, and from which verb?'
+  a: 'The setting of the sun, the west, from *occidō*, "set" (Chapter 68''s *sōlēs occidere*).'
+  ref: g-07
+- id: vi69-f-44
+  type: forms
+  q: '*Aquītānia … spectat inter occāsum sōlis et septentriōnēs.* Which way?'
+  a: 'Between west and north: northwest.'
+  ref: g-07
+- id: vi69-f-45
+  type: forms
+  q: 'Why does the Oxford text on Perseus bracket 1.1.5–7?'
+  a: 'The editor (Rice Holmes, 1914) suspects a later hand added them; most school texts print them.'
+  ref: g-07
+- id: vi69-f-46
+  type: forms
+  q: 'The shape of *Gallic War* 1.1?'
+  a: 'Map, people, reasons, map: three parts and peoples, the bravest and why, where each part lies.'
+  ref: g-08
+- id: vi69-f-47
+  type: forms
+  q: '*nostrā* and *prōvinciae* in 1.1 tell you what about Caesar''s readers?'
+  a: 'They are Romans: "our" language is Latin, and "the Province" needs no explaining.'
+  ref: g-08
+- id: vi69-f-48
+  type: forms
+  q: '*nostrīs mīlitibus cūnctantibus*: which construction?'
+  a: 'Ablative absolute with a present participle: "while our soldiers were hesitating."'
+  ref: g-11
+- id: vi69-f-49
+  type: forms
+  q: '*quī X legiōnis aquilam gerēbat … inquit*: who is the subject?'
+  a: '"(The man) who carried the eagle of the Tenth": the antecedent is left out (A&G §307c).'
+  ref: g-11
+- id: vi69-f-50
+  type: forms
+  q: '*obtestātus deōs, ut ea rēs legiōnī fēlīciter ēvenīret.* Translate.'
+  a: '"Having called on the gods that this act might turn out well for the legion."'
+  ref: g-11
+- id: vi69-f-51
+  type: forms
+  q: '*"Dēsilīte," inquit, "mīlitēs, nisi vultis aquilam hostibus prōdere."* Translate.'
+  a: '"Jump down, soldiers," he said, "unless you all want to hand the eagle over to the enemy."'
+  ref: g-11
+- id: vi69-f-52
+  type: forms
+  q: '*ego certē meum reī pūblicae atque imperātōrī officium praestiterō.* Translate; which tense?'
+  a: '"I, at least, will have done my duty to the state and to my general." Future perfect.'
+  ref: g-11
+- id: vi69-f-53
+  type: forms
+  q: '*Hoc cum vōce magnā dīxisset, sē ex nāvī prōiēcit.* Translate.'
+  a: '"When he had said this in a loud voice, he threw himself from the ship."'
+  ref: g-11
+- id: vi69-f-54
+  type: forms
+  q: '*Tum nostrī cohortātī inter sē, nē tantum dēdecus admitterētur, ūniversī ex nāvī dēsiluērunt.* Translate.'
+  a: '"Then our men, urging one another on so that so great a disgrace should not be allowed, jumped down from the ship all together."'
+  ref: g-11
+- id: vi69-f-55
+  type: forms
+  q: '*subsecūtī hostibus adpropinquāvērunt*: why *hostibus*?'
+  a: 'Dative with the compound *adpropinquō* (= *appropinquō*): "drew near **to** the enemy."'
+  ref: g-11
+- id: vi69-f-56
+  type: forms
+  q: '*Hoc ūnum ad prīstinam fortūnam Caesarī dēfuit.* Translate.'
+  a: '"This one thing was missing from Caesar''s usual good fortune." (*Gallic War* 4.26.5)'
+  ref: g-11
+- id: vi69-f-57
+  type: forms
+  q: 'Grandma''s *Cāseus est omnis dīvīsus in partēs trēs*: why *dīvīsus*?'
+  a: '*Cāseus* is masculine, so the participle agrees with it (*omnis* is the same for masculine and feminine).'
+  ref: g-10
+- id: vi69-c-01
+  type: choose
+  q: '*quārum ūnam incolunt Belgae*: the subject?'
+  options:
+  - Belgae
+  - ūnam
+  - quārum
+  a: 'Belgae'
+  why: '*Ūnam* (*partem*) is the object; the Belgians do the living.'
+  ref: g-02
+- id: vi69-c-02
+  type: choose
+  q: '*Gallōs … Garumna flūmen … dīvidit*: what divides what?'
+  options:
+  - the river divides the Gauls
+  - the Gauls divide the river
+  - the Gauls are divided by the Belgians
+  a: 'the river divides the Gauls'
+  why: '*Gallōs* is accusative (object); *Garumna flūmen* is nominative (subject).'
+  ref: g-03
+- id: vi69-c-03
+  type: choose
+  q: '*proximī sunt Germānīs*: what case is *Germānīs*?'
+  options:
+  - dative
+  - ablative
+  - accusative
+  a: 'dative'
+  why: '*Proximus* takes the dative: "nearest to."'
+  ref: g-04
+- id: vi69-c-04
+  type: choose
+  q: '*Quā dē causā Helvētiī quoque…* (no question mark) means:'
+  options:
+  - for this reason
+  - for what reason?
+  - because of whom
+  a: 'for this reason'
+  why: 'The relative at the start points back to the reason just given.'
+  ref: g-06
+- id: vi69-c-05
+  type: choose
+  q: '*cum aut suīs fīnibus eōs prohibent*: which *cum*?'
+  options:
+  - plain "when," fact mood
+  - '"since," subjunctive'
+  - '"with," preposition'
+  a: 'plain "when," fact mood'
+  why: '*Prohibent* is indicative: *cum* just tells when (Chapter 55).'
+  ref: g-06
+- id: vi69-c-06
+  type: choose
+  q: '*spectant in septentriōnem et orientem sōlem*: they face'
+  options:
+  - northeast
+  - northwest
+  - southeast
+  a: 'northeast'
+  why: '*Septentriōnēs* = north; *oriēns sōl* = the rising sun, east.'
+  ref: g-07
+- id: vi69-c-07
+  type: choose
+  q: '*cohortātī inter sē*: what is *cohortātī*?'
+  options:
+  - a deponent past participle, active meaning
+  - a perfect passive participle, passive meaning
+  - a present participle
+  a: 'a deponent past participle, active meaning'
+  why: '*Cohortor* is deponent: "having urged" (each other), not "having been urged."'
+  ref: g-11
+- id: vi69-e-01
+  type: error
+  q: 'Fix: "*Quārum ūnam incolunt Belgae*: one of the Belgians lives there."'
+  a: '*Ūnam* is "one (part)," the object: "of which the Belgians live in one."'
+  ref: g-09
+- id: vi69-e-02
+  type: error
+  q: 'Fix: "*Gallōs … dīvidit*: the Gauls divide the river."'
+  a: '*Gallōs* is the object; the river divides the Gauls.'
+  ref: g-09
+- id: vi69-e-03
+  type: error
+  q: 'Fix: "*Quā dē causā* in 1.1.4 asks a question."'
+  a: 'No question mark: it points back, "for this reason."'
+  ref: g-09
+- id: vi69-e-04
+  type: error
+  q: 'Fix: "*Germānīs* after *proximī* is ablative."'
+  a: 'Dative: *proximus* takes the dative, "nearest to."'
+  ref: g-09
+- id: vi69-e-05
+  type: error
+  q: 'Fix: "*suīs fīnibus eōs prohibent*: they keep their own people out of the Germans'' land."'
+  a: '*Suīs* = the subject''s own (the Helvetians''); *eōs* = the Germans: "they keep them out of their own territory."'
+  ref: g-09
+- id: vi69-e-06
+  type: error
+  q: 'Fix: "*Caesar* in the *Gallic War* is another man; the author would say *ego*."'
+  a: 'Same man: the Law of Caesar''s Name, third person.'
+  ref: g-09

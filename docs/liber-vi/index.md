@@ -21,7 +21,7 @@ Chapter numbers continue across books. **G** = grammar · **V** = vocabulary · 
 | 66 | [**Quantitās**](06-quantitas.md) | G: syllable quantity rules; accent recap. | ✅ available |
 | 67 | [**Arma Virumque**](07-arma-virumque.md) | G: dactylic hexameter scansion; elision. | ✅ available |
 | 68 | [**Ōdī et Amō**](08-odi-et-amo.md) | G: elegiac couplet; hendecasyllable; Catullus. | ✅ available |
-| 69 | **Caesar** | Reading: De Bello Gallico excerpts with frames. | coming |
+| 69 | [**Caesar**](09-caesar.md) | Reading: De Bello Gallico excerpts with frames. | ✅ available |
 | 70 | **Phaedrus et Mārtiālis** | Reading: fables & epigrams. | coming |
 | 71 | **Cicerō et Ovidius** | Reading: letters, Metamorphoses excerpts. | coming |
 | 72 | **Vergilius** | Reading: Aeneid I opening; course capstone. | coming |
