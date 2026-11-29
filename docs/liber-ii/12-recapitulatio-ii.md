@@ -140,7 +140,7 @@ Ego mē lavō. Avus sē lavat. Ipse dīxit. Suum cuique.
 | Question | Answer |
 |---|---|
 | *Ūnus* surprise endings? *Duo* and *trēs* in brief? | Gen. *ūnīus*, dat. *ūnī*. *Duo, duae, duo* · *trēs, tria* (with *duōbus, tribus*…). |
-| 4–10, *centum*, *mille/mīlia*? Law of the Part? | 4–10 and *centum* indeclinable; *mīlia* + gen. Partitive genitive: *duo nostrum · pars cāseī · satis pecūniae.* |
+| 4–10, *centum*, *mīlle/mīlia*? Law of the Part? | 4–10 and *centum* indeclinable; *mīlia* + gen. Partitive genitive: *duo nostrum · pars cāseī · satis pecūniae.* |
 | *Quot?* vs *quantī?* Law of When? | How many? · for how much? (indefinite price gen.). Bare ablative when: *hōrā tertiā · diē tertiā · nocte.* |
 | "Four cheeses for one dēnārius, at the third hour." Ordinals 1st–5th. | *Quattuor cāseī ūnō dēnāriō, hōrā tertiā.* · *Prīmus…quīntus.* |
 | Trap: *In diem tertium veniō* for "on the third day." Motto *Pecūnia nōn olet.* | *Diē tertiā.* "Money doesn't smell." |

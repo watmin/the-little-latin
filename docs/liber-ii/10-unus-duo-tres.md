@@ -7,9 +7,9 @@
 !!! abstract "In this chapter"
     - **Saying:** *Ūnus cāseus.* · *Duo nostrum.* · *Partēs trēs.* · *Quantī est?* · *Duōbus dēnāriīs.* · *Hōrā tertiā.* · *Ūna hirundō nōn facit vēr.* · *Pecūnia nōn olet.* · *Carpe diem.*
     - **Grammar words, in plain English:** numeral (a counting word: one, two, three…); partitive genitive ("of" after a number, part, or "how many" — a part of the whole); ablative of time (the when-case without a preposition: *at the third hour*)
-    - **Forms:** *ūnus, ūna, ūnum* (*ūnīus, ūnī*); *duo, duae, duo*; *trēs, tria*; *quattuor…decem*; *centum*; *mille / mīlia*; *prīmus, secundus, tertius…*; *quantī?*; coins *as, sēstertius, dēnārius*; *hōra*; months; *Kalendae, Nōnae, Īdūs* (chunks)
+    - **Forms:** *ūnus, ūna, ūnum* (*ūnīus, ūnī*); *duo, duae, duo*; *trēs, tria*; *quattuor…decem*; *centum*; *mīlle / mīlia*; *prīmus, secundus, tertius…*; *quantī?*; coins *as, sēstertius, dēnārius*; *hōra*; months; *Kalendae, Nōnae, Īdūs* (chunks)
     - **Laws:** the Law of *Ūnus* (names the *ūnus nauta* set); the Law of the Part; the Law of When
-    - **Words:** *ūnus, duo, trēs, quattuor, quīnque, sex, septem, octō, novem, decem, centum, mille, quot, quantī, hōra, mēnsis, annus, as, sēstertius, dēnārius, cōnstō, vendō, prīmus, secundus, tertius*
+    - **Words:** *ūnus, duo, trēs, quattuor, quīnque, sex, septem, octō, novem, decem, centum, mīlle, quot, quantī, hōra, mēnsis, annus, as, sēstertius, dēnārius, cōnstō, vendō, prīmus, secundus, tertius*
     - **Reading:** *Quantī cāseus?* (how many cheeses, for how much, at what hour)
     - **Speaking:** count 1–10; ask *quot?* and *quantī?*; name a price and an hour
 
@@ -78,7 +78,7 @@ Duo puerī. Duae puellae. Duo māla. Trēs mīlitēs. Tria nōmina.
 
 :: Quot hominēs, tot sententiae. || As many people, so many opinions. (Terence, *Phormio* 454; Chapter 14 had *Quot capita, tot sententiae*)
 
-Quattuor, quīnque, sex, septem, octō, novem, decem. Centum. Mille. Quot cāseī?
+Quattuor, quīnque, sex, septem, octō, novem, decem. Centum. Mīlle. Quot cāseī?
 
 {#g-03}
 
@@ -89,7 +89,7 @@ Quattuor, quīnque, sex, septem, octō, novem, decem. Centum. Mille. Quot cāse�
 | Chapter 9 named *Quīntus* ("fifth"). Which counting word sits under that name? | ***Quīnque***, five. *Quīntus* is the **ordinal** (fifth in line) — §4. |
 | Chapter 20: why is December the twelfth month if *decem* means ten? | Old Roman year began in March, so *September…December* were months 7–10. *Decem* paid off. |
 | *Centum*: one hundred. Indeclinable, like *decem*. | *Centum mīlitēs*, "a hundred soldiers." |
-| *Mille*: a thousand. As an adjective with a singular noun idea, it stays *mille*: *mille mīlitēs*, "a thousand soldiers." | For "thousands," Latin uses the noun ***mīlia*** (neuter plural) + a genitive: *duo mīlia mīlitum*, "two thousand soldiers" (literally "two thousands of soldiers"). |
+| *Mīlle*: a thousand. As an adjective with a singular noun idea, it stays *mīlle*: *mīlle mīlitēs*, "a thousand soldiers." | For "thousands," Latin uses the noun ***mīlia*** (neuter plural) + a genitive: *duo mīlia mīlitum*, "two thousand soldiers" (literally "two thousands of soldiers"). |
 | *Quot?* means "how many?" Chapter 14's motto used it. Answer with a number. | *Quot cāseī sunt? Trēs.* · *Quot puerī? Duo nostrum.* |
 | After a number, a part, or *quot / multī / paucī / nihil / satis*, Latin often puts the whole in the **genitive**: *duo nostrum*, *pars cāseī*, *nihil novī*, *satis pecūniae*. | "Two **of us**," "a part **of the cheese**," "nothing **of new**," "enough **of money**." That's the **partitive genitive** — the "of" of the part. |
 | "Many of the Romans." "A part of the cheese." "Enough money." | *Multī Rōmānōrum. Pars cāseī. Satis pecūniae.* Chapter 1's *satis* ("enough") now takes a genitive partner: enough **of** money. |
@@ -248,7 +248,7 @@ Audī et dīc.
 | *duo · duae · duōrum · duōbus · duōs*? | DU-o · DU-aye · du-OH-rum · du-OH-bus · DU-ohs. Long *ō* in *duōrum, duōbus, duōs*. |
 | *trēs · tria · trium · tribus*? | trays · TRI-a · TRI-um · TRI-bus. |
 | *quattuor · quīnque · sex · septem · octō · novem · decem*? | KWAT-tu-or · KWEEN-kweh · sex · SEP-tem · OK-tō · NO-wem · DE-kem. |
-| *centum · mille · mīlia · quantī · quot*? | KEN-tum · MIL-leh · MEE-li-a · KWAN-tee · kwot. |
+| *centum · mīlle · mīlia · quantī · quot*? | KEN-tum · MEEL-leh · MEE-li-a · KWAN-tee · kwot. |
 | *hōra · dēnārius · sēstertius · as, assis · cōnstat*? | HOH-ra · day-NAH-ri-us · say-STER-ti-us · ahs, AS-sis · KON-stat. |
 | *prīmus · secundus · tertius · quīntus · September*? | PREE-mus · se-KUN-dus · TER-ti-us · KWEEN-tus · sep-TEM-ber. |
 
@@ -268,7 +268,7 @@ Audī et dīc.
 | *novem* | nine (indeclinable) |
 | *decem* | ten (indeclinable) |
 | *centum* | a hundred (indeclinable) |
-| *mille · mīlia, mīlium* | a thousand · thousands (n. pl. + gen.) |
+| *mīlle · mīlia, mīlium* | a thousand · thousands (n. pl. + gen.) |
 | *quot?* | how many? |
 | *quantī?* | for how much? (gen. of price) |
 | *prīmus, prīma, prīmum* | first |

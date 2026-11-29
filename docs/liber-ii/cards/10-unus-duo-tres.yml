@@ -13,7 +13,7 @@ cards:
   - {id: ii22-v-novem, type: vocab, la: "novem", en: "nine (indeclinable)", ref: g-03}
   - {id: ii22-v-decem, type: vocab, la: "decem", en: "ten (indeclinable)", ref: g-03}
   - {id: ii22-v-centum, type: vocab, la: "centum", en: "a hundred (indeclinable)", ref: g-03}
-  - {id: ii22-v-mille, type: vocab, la: "mille · mīlia, mīlium", en: "a thousand · thousands (n. pl. + gen.)", ref: g-03}
+  - {id: ii22-v-mille, type: vocab, la: "mīlle · mīlia, mīlium", en: "a thousand · thousands (n. pl. + gen.)", ref: g-03}
   - {id: ii22-v-quot, type: vocab, la: "quot?", en: "how many?", ref: g-03}
   - {id: ii22-v-quanti, type: vocab, la: "quantī?", en: "for how much? (gen. of price)", ref: g-05}
   - {id: ii22-v-primus, type: vocab, la: "prīmus, prīma, prīmum", en: "first", ref: g-04}
@@ -33,7 +33,7 @@ cards:
   - {id: ii22-f-duobus, type: forms, q: "\"With two soldiers.\" \"To two girls.\"", a: "*Cum duōbus mīlitibus. Duābus puellīs.*", ref: g-02}
   - {id: ii22-f-tres-table, type: forms, q: "Forms of *trēs*: subject n., of, to/for.", a: "*Tria; trium; tribus.*", ref: g-02}
   - {id: ii22-f-1-10, type: forms, q: "Chant 1–10.", a: "*Ūnus, duo, trēs, quattuor, quīnque, sex, septem, octō, novem, decem.*", ref: g-03}
-  - {id: ii22-f-milia, type: forms, q: "*Mille* vs *mīlia*: \"a thousand soldiers\" · \"two thousand soldiers.\"", a: "*Mille mīlitēs* (adj.). *Duo mīlia mīlitum* (*mīlia* + genitive).", ref: g-03}
+  - {id: ii22-f-milia, type: forms, q: "*Mīlle* vs *mīlia*: \"a thousand soldiers\" · \"two thousand soldiers.\"", a: "*Mīlle mīlitēs* (adj.). *Duo mīlia mīlitum* (*mīlia* + genitive).", ref: g-03}
   - {id: ii22-f-partitive, type: forms, q: "Law of the Part? Example with *duo*.", a: "After a number/part-word/*quot*, the whole is often genitive: *duo nostrum*, *pars cāseī*, *satis pecūniae*.", ref: g-03}
   - {id: ii22-f-nostrum, type: forms, q: "\"Three of us\": *nostrum* or *nostrī*?", a: "*Trēs nostrum* — partitive after a number (Chapter 21 paid off).", ref: g-03}
   - {id: ii22-f-ordinals, type: forms, q: "First, second, third (masculine).", a: "*Prīmus, secundus, tertius.*", ref: g-04}

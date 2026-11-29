@@ -338,7 +338,7 @@ Catullus | cum tantum sciat esse bāsiōrum. || Catullus | when he knows there a
 | *pentameter · hendecasyllabus · elegī · Catullus · Cupīdō*? | pen-TA-me-ter · hen-de-ka-SÜL-la-bus · E-le-gee · ka-TUL-lus · ku-PEE-doh. (*Y* is Chapter 65's Greek sound, French *u*.) |
 | *quārē · fortasse · requīris · excrucior · fierī*? | KWAH-ray · for-TAS-se · re-KWEE-ris · eks-KRU-ki-or · FI-e-ree. |
 | *Vīvāmus · Lesbia · rūmōrēsque · sevēriōrum · aestimēmus*? | wee-WAH-mus · LES-bi-a · roo-moh-RAYS-kwe · se-way-ri-OH-rum · ai-sti-MAY-mus. (*-que* pulls the stress forward: Chapter 66's leaning tag.) |
-| *bāsia · mīlle · deinde · conturbābimus · invidēre · trīcēsimā sextā*? | BAH-si-a · MEEL-le · DAYN-de · kon-tur-BAH-bi-mus · in-wi-DAY-re · tree-KAY-si-mah SEKS-tah. (*Mīlle* has a long *ī*; Chapter 22 wrote it *mille*.) |
+| *bāsia · mīlle · deinde · conturbābimus · invidēre · trīcēsimā sextā*? | BAH-si-a · MEEL-le · DAYN-de · kon-tur-BAH-bi-mus · in-wi-DAY-re · tree-KAY-si-mah SEKS-tah. (*Mīlle* has a long *ī*, as in Chapter 22.) |
 
 !!! success "Ōdī et amō: tua sunt!"
     You can now read Catullus in his meters. A **pentameter** is a hexameter with half of feet three and six stolen: **– ˘˘ / – ˘˘ / – ‖ – ˘ ˘ / – ˘ ˘ / ×**, a word end at the **middle break**, spondees only in the first half, **12–14** syllables. A hexameter and a pentameter make an **elegiac couplet**: the long line rises, the short line falls, and the thought ends with the pair. A **hendecasyllable** is always **eleven** syllables: **× × / – ˘ ˘ / – ˘ / – ˘ / – ×**. Next, Chapter 69 *Caesar*: no verse at all, but the first real chapters of the *Gallic War*.
