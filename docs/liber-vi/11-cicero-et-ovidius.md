@@ -323,18 +323,18 @@ Quīntus | Sī plūs cāseī habērem, nōn scrīberem. Nunc tū fac ut cāseum 
 Marcus | Sed Avia hīc sedet! Cūr epistulam scrībis? || Marcus | But Grandma is sitting right here! Why are you writing a letter?
 Quīntus | Quia epistula nōn potest "nōn" dīcere! || Quintus | Because a letter can't say "no"!
 Avia | Epistula tua mē nōn movet. Sed Cicerōnis verba bona sunt: "Cūrā ut valeās." Valētūdinem tuam cūrā: nimium cāseī nocet. || Grandma | Your letter doesn't move me. But Cicero's words are good: "Take care to be well." Look after your health: too much cheese does harm.
-Cornēlia | Nunc Ovidius! Avē, lege prīmum versum! || Cornelia | Now Ovid! Grandpa, read the first line!
+Cornēlia | Nunc Ovidius! Ave, lege prīmum versum! || Cornelia | Now Ovid! Grandpa, read the first line!
 Avus | "In nova fert animus mūtātās dīcere fōrmās corpora." || Grandpa | "My mind carries me to tell of shapes changed into new bodies."
 Marcus | Manūs plaudō: In-no-va, fer-ta-ni, mus-mū, tā-tās, dī-ce-re, fōr-mās! Sex pedēs! || Marcus | I clap: (the six feet). Six feet!
 Cornēlia | Ego Daphnē sum, et Quīntus Apollō est! Fugiō! || Cornelia | I'm Daphne, and Quintus is Apollo! I'm running away!
 Iōannēs | Quīntus Cornēliam circum mēnsam sequitur. Canis quoque currit, sed ad arcam. || John | Quintus chases Cornelia around the table. The dog runs too, but to the chest.
-Cornēlia | "Fer, pater, opem!" Avē, tū pater es! || Cornelia | "Father, bring help!" Grandpa, you're the father!
+Cornēlia | "Fer, pater, opem!" Ave, tū pater es! || Cornelia | "Father, bring help!" Grandpa, you're the father!
 Avus | Quid feram? Ecce, rāmus laurī! || Grandpa | What am I to bring? Look, a laurel branch!
 Cornēlia | Rāmum teneō! "In rāmōs bracchia crēscunt!" || Cornelia | I'm holding the branch! "My arms are growing into branches!"
 Quīntus | "Arbor eris mea, Cornēlia!" || Quintus | "You will be my tree, Cornelia!"
 Avia | Laurus mea in culīnā est, nōn in cithara! Nōlī rāmum tangere, Quīnte! || Grandma | My laurel is in the kitchen, not on a lyre! Don't touch the branch, Quintus!
 Avus | "Remanet nitor ūnus in illā," Ovidius dīcit. In Cornēliā quoque nitor manet. || Grandpa | "Only her gleam stays in her," Ovid says. In Cornelia too, the gleam stays.
-Cornēlia | Grātiās, Avē. Sed nunc rogō: quid crās legēmus? || Cornelia | Thank you, Grandpa. But now I ask: what shall we read tomorrow?
+Cornēlia | Grātiās, Ave. Sed nunc rogō: quid crās legēmus? || Cornelia | Thank you, Grandpa. But now I ask: what shall we read tomorrow?
 Avus | Crās Vergilium legēmus: "Arma virumque canō." Hunc versum iam scandimus; crās tōtum prooemium legēmus. || Grandpa | Tomorrow we'll read Vergil: "Arms and the man I sing." We already scan this line; tomorrow we'll read the whole opening.
 Avia | Dummodo nē canis arcam aperiat! || Grandma | As long as the dog doesn't open the chest!
 :::

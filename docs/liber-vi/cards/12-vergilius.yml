@@ -1,0 +1,584 @@
+book: vi
+ch: 72
+page: liber-vi/12-vergilius.md
+cards:
+- id: vi72-v-musa-mihi-causas-memora
+  type: vocab
+  la: Mūsa, mihi causās memorā
+  en: Muse, tell me the causes (Vergil, *Aeneid* 1.8)
+  ref: g-03
+- id: vi72-v-tantaene-animis-caelestibus
+  type: vocab
+  la: Tantaene animīs caelestibus īrae?
+  en: Is there such anger in heavenly hearts? (*Aeneid* 1.11)
+  ref: g-04
+- id: vi72-v-durate-et-vosmet-rebus-serva
+  type: vocab
+  la: Dūrāte, et vōsmet rēbus servāte secundīs
+  en: Hold out, y'all, and keep yourselves for better times (*Aeneid* 1.207)
+  ref: g-12
+- id: vi72-v-musa-musae
+  type: vocab
+  la: Mūsa, Mūsae
+  en: f. a Muse, a goddess of song and poetry
+  ref: g-03
+- id: vi72-v-memoro-memorare-memoravi-mem
+  type: vocab
+  la: memorō, memorāre, memorāvī, memorātum
+  en: tell, recount
+  ref: g-03
+- id: vi72-v-laedo-laedere-laesi-laesum
+  type: vocab
+  la: laedō, laedere, laesī, laesum
+  en: hurt, offend
+  ref: g-03
+- id: vi72-v-volvo-volvere-volvi-volutum
+  type: vocab
+  la: volvō, volvere, volvī, volūtum
+  en: roll; roll through
+  ref: g-04
+- id: vi72-v-casus-casus
+  type: vocab
+  la: cāsus, cāsūs
+  en: m. fall, mishap, misfortune; (in grammar) case
+  ref: g-04
+- id: vi72-v-insignis-insigne
+  type: vocab
+  la: īnsignis, īnsigne
+  en: outstanding, marked out
+  ref: g-04
+- id: vi72-v-pietas-pietatis
+  type: vocab
+  la: pietās, pietātis
+  en: f. devotion, sense of duty (to gods, family, country)
+  ref: g-04
+- id: vi72-v-pius-pia-pium
+  type: vocab
+  la: pius, pia, pium
+  en: dutiful, devoted
+  ref: g-04
+- id: vi72-v-impello-impellere-impuli-imp
+  type: vocab
+  la: impellō, impellere, impulī, impulsum
+  en: drive, push (someone to do something)
+  ref: g-04
+- id: vi72-v-caelestis-caeleste
+  type: vocab
+  la: caelestis, caeleste
+  en: heavenly; *caelestēs*, the gods
+  ref: g-04
+- id: vi72-v-colonus-coloni
+  type: vocab
+  la: colōnus, colōnī
+  en: m. settler; farmer
+  ref: g-06
+- id: vi72-v-ostium-ostii
+  type: vocab
+  la: ōstium, ōstiī
+  en: n. mouth (of a river); doorway
+  ref: g-06
+- id: vi72-v-ops-opis
+  type: vocab
+  la: ops, opis
+  en: f. help; plural *opēs, opum*, wealth, resources
+  ref: g-06
+- id: vi72-v-asper-aspera-asperum
+  type: vocab
+  la: asper, aspera, asperum
+  en: rough, harsh, fierce
+  ref: g-06
+- id: vi72-v-currus-currus
+  type: vocab
+  la: currus, currūs
+  en: m. chariot
+  ref: g-07
+- id: vi72-v-sino-sinere-sivi-situm
+  type: vocab
+  la: sinō, sinere, sīvī, situm
+  en: allow, let
+  ref: g-07
+- id: vi72-v-foveo-fovere-fovi-fotum
+  type: vocab
+  la: foveō, fovēre, fōvī, fōtum
+  en: keep warm; cherish, favor
+  ref: g-07
+- id: vi72-v-moles-molis
+  type: vocab
+  la: mōlēs, mōlis
+  en: f. mass, weight; huge effort
+  ref: g-08
+- id: vi72-v-condo-condere-condidi-condit
+  type: vocab
+  la: condō, condere, condidī, conditum
+  en: found, build
+  ref: g-08
+- id: vi72-v-gens-gentis
+  type: vocab
+  la: gēns, gentis
+  en: f. people, nation, clan
+  ref: g-08
+- id: vi72-v-socius-socii
+  type: vocab
+  la: socius, sociī
+  en: m. comrade, ally
+  ref: g-12
+- id: vi72-v-ignarus-ignara-ignarum
+  type: vocab
+  la: ignārus, ignāra, ignārum
+  en: not knowing, unacquainted with (+ gen.)
+  ref: g-12
+- id: vi72-v-discrimen-discriminis
+  type: vocab
+  la: discrīmen, discrīminis
+  en: n. danger, crisis
+  ref: g-12
+- id: vi72-v-sedes-sedis
+  type: vocab
+  la: sēdēs, sēdis
+  en: f. seat, home, settled place
+  ref: g-12
+- id: vi72-v-duro-durare-duravi-duratum
+  type: vocab
+  la: dūrō, dūrāre, dūrāvī, dūrātum
+  en: hold out, endure; harden
+  ref: g-12
+- id: vi72-v-forsan
+  type: vocab
+  la: forsan
+  en: perhaps
+  ref: g-12
+- id: vi72-f-01
+  type: forms
+  q: '*Crās Vergilium legēmus: "Arma virumque canō." Hunc versum iam scandimus; crās tōtum prooemium legēmus.* Translate.'
+  a: '"Tomorrow we''ll read Vergil: ''Arms and the man I sing.'' We already scan this line; tomorrow we''ll read the whole opening." *Prooemium* = the proem, the opening.'
+  ref: g-01
+- id: vi72-f-02
+  type: forms
+  q: Who was Vergil, in a line?
+  a: 'Publius Vergilius Marō (70–19 BC), from near Mantua: the *Eclogues*, the *Georgics*, and the *Aeneid* (twelve books of hexameters, still being revised when he died).'
+  ref: g-01
+- id: vi72-f-03
+  type: forms
+  q: '*Fertur Vergilius Aenēida combūrī voluisse.* Translate.'
+  a: '"Vergil is said to have wanted the *Aeneid* burned." *Fertur* + infinitive: "the story goes" (Chapter 41).'
+  ref: g-01
+- id: vi72-f-04
+  type: forms
+  q: What is the *Aeneid* about?
+  a: Aeneas, a Trojan prince, escapes burning Troy, wanders the sea, and reaches Italy, where his descendants will found Rome.
+  ref: g-01
+- id: vi72-f-05
+  type: forms
+  q: What is an **epic**?
+  a: A long poem in hexameters about heroes and gods (Homer's *Iliad* and *Odyssey*; Vergil's *Aeneid*).
+  ref: g-01
+- id: vi72-f-06
+  type: forms
+  q: '*Arma virumque canō*: who sings, and what?'
+  a: 'Vergil: *canō*, "I sing," with two objects: *arma*, war, and *virum*, the man.'
+  ref: g-02
+- id: vi72-f-07
+  type: forms
+  q: Is Aeneas named in the opening?
+  a: No. He is *virum*, *quī*, *ille*. His name first appears at line 92.
+  ref: g-02
+- id: vi72-f-08
+  type: forms
+  q: '*Trōiae quī prīmus ab ōrīs Ītaliam … Lāvīniaque vēnit lītora*: where''s the verb, and why no *ad*?'
+  a: '*Vēnit*, at the end of line 2 (Waiting Verb). Poets often drop *ad* with "to" a place (Chapter 45).'
+  ref: g-02
+- id: vi72-f-09
+  type: forms
+  q: '*dum conderet urbem*: translate.'
+  a: '"Until he could found a city": *dum* + subjunctive, "until" (Chapter 59).'
+  ref: g-02
+- id: vi72-f-10
+  type: forms
+  q: What is the last word of the *Aeneid*'s first sentence?
+  a: '*Rōmae*: "(the walls of high) Rome."'
+  ref: g-02
+- id: vi72-f-11
+  type: forms
+  q: '*Mūsa, mihi causās memorā*: the call and the command?'
+  a: 'Call: *Mūsa* (vocative). Command: *memorā*, "tell!" "Muse, tell me the causes."'
+  ref: g-03
+- id: vi72-f-12
+  type: forms
+  q: What is an **invocation**?
+  a: 'The call to the Muse for help, a poet''s prayer: *Mūsa, … memorā*.'
+  ref: g-03
+- id: vi72-f-13
+  type: forms
+  q: '*quō nūmine laesō*: what kind of pair?'
+  a: 'An untied pair (ablative absolute, Chapter 40): "with what divine power of hers offended."'
+  ref: g-03
+- id: vi72-f-14
+  type: forms
+  q: '*quidve dolēns*: what are *-ve* and *dolēns*?'
+  a: '*-ve* = "or" (stuck on like *-que*); *dolēns* = present participle of *doleō*: "or grieving at what."'
+  ref: g-03
+- id: vi72-f-15
+  type: forms
+  q: Why does the Latin Library print *mihī* in 1.8?
+  a: 'The last *i* of *mihi* can count long or short in verse; line 8 needs it long: *Mū-sa mi / hī cau…*'
+  ref: g-03
+- id: vi72-f-16
+  type: forms
+  q: '*rēgīna deum*: who, and what is *deum*?'
+  a: Juno, "the queen of the gods." *Deum* = *deōrum*.
+  ref: g-04
+- id: vi72-f-17
+  type: forms
+  q: '*tot volvere cāsūs … tot adīre labōrēs*: translate.'
+  a: '"To roll through so many misfortunes … to face so many hardships."'
+  ref: g-04
+- id: vi72-f-18
+  type: forms
+  q: Where does grammar's word "case" come from?
+  a: 'From *cāsus*, "a fall": Roman grammarians called the cases *cāsūs*.'
+  ref: g-04
+- id: vi72-f-19
+  type: forms
+  q: '*īnsignem pietāte virum*: translate. What is *pietāte*?'
+  a: '"A man outstanding for his devotion." *Pietāte*: ablative of respect (Chapter 35).'
+  ref: g-04
+- id: vi72-f-20
+  type: forms
+  q: What is *pietās*, and what does Vergil call Aeneas?
+  a: 'Devotion, duty to gods, family, and country. *Pius Aenēās* (1.378: *Sum pius Aenēās*).'
+  ref: g-04
+- id: vi72-f-21
+  type: forms
+  q: '*impulerit*: form and why?'
+  a: 'Perfect subjunctive of *impellō* in a tucked-in question after *memorā* (Chapters 53–54): "(tell me why she) drove."'
+  ref: g-04
+- id: vi72-f-22
+  type: forms
+  q: '*Tantaene animīs caelestibus īrae?* Translate. What case is *animīs*?'
+  a: '"Do heavenly hearts have such great anger?" Dative of having (*Liber mihi est*); *sunt* is understood.'
+  ref: g-04
+- id: vi72-f-23
+  type: forms
+  q: Where is the elision in *Tantaene animīs*?
+  a: '*Tantaen(e) animīs*: *tan-tae-na-ni-mīs*.'
+  ref: g-04
+- id: vi72-f-24
+  type: forms
+  q: The three moves of the *Aeneid*'s proem?
+  a: 1. The subject (*Arma virumque*). 2. The call to the Muse (*Mūsa, … memorā*). 3. The question (*Tantaene animīs caelestibus īrae?*).
+  ref: g-05
+- id: vi72-f-25
+  type: forms
+  q: Law of the Proem?
+  a: An epic opens with its subject, a call to the Muse (vocative + command), and a big question. The rest of the poem is the answer.
+  ref: g-05
+- id: vi72-f-26
+  type: forms
+  q: '"Juno doesn''t love Aeneas."'
+  a: '*Iūnō Aenēam nōn amat.* (Accusative *Aenēam*, or Greek *Aenēān*.)'
+  ref: g-05
+- id: vi72-f-27
+  type: forms
+  q: '*Urbs antīqua fuit.* Translate. Why *fuit*?'
+  a: '"There was (once) an ancient city." A finished whole (Chapter 26); Rome destroyed Carthage in 146 BC.'
+  ref: g-06
+- id: vi72-f-28
+  type: forms
+  q: '*Tyriī tenuēre colōnī*: what is *tenuēre*?'
+  a: '*Tenuērunt*, "they held" (poets'' *-ēre* = *-ērunt*). "Settlers from Tyre held it."'
+  ref: g-06
+- id: vi72-f-29
+  type: forms
+  q: Why does Vergil's text spell *Karthāgō* with a *K*?
+  a: It's the old spelling of *Carthāgō*; *K* and *C* both say *k*.
+  ref: g-06
+- id: vi72-f-30
+  type: forms
+  q: '*Ītaliam contrā Tiberīnaque longē ōstia*: translate. Where is *contrā*?'
+  a: '"Facing Italy and, far off, the Tiber''s mouth." *Contrā* comes after its noun; *Tiberīna … ōstia* is a split pair.'
+  ref: g-06
+- id: vi72-f-31
+  type: forms
+  q: '*dīves opum studiīsque asperrima bellī*: translate.'
+  a: '"Rich in wealth and fiercest in the pursuits of war." *Dīves* + genitive; *studiīs* respect; *asperrima* superlative.'
+  ref: g-06
+- id: vi72-f-32
+  type: forms
+  q: '*quam Iūnō fertur … coluisse*: translate.'
+  a: '"Which Juno is said to have cherished." *Quam* = Carthage; *fertur* + perfect infinitive (Chapter 41).'
+  ref: g-07
+- id: vi72-f-33
+  type: forms
+  q: '*terrīs magis omnibus ūnam*: why the ablative?'
+  a: '"More than all lands, alone": the ablative after *magis* says "than" (Law of *Quam* and the Ablative).'
+  ref: g-07
+- id: vi72-f-34
+  type: forms
+  q: '*posthabitā … Samō*: translate.'
+  a: '"With Samos held second": an untied pair (Chapter 40).'
+  ref: g-07
+- id: vi72-f-35
+  type: forms
+  q: '*hīc illius arma, hīc currus fuit*: how many verbs? How is *illius* said here?'
+  a: 'One, *fuit*, shared (Law of the Shared Verb): "here were her arms, here her chariot." *Illius* with a short *i*, as epic poets usually say it (prose *illīus*).'
+  ref: g-07
+- id: vi72-f-36
+  type: forms
+  q: '*hoc rēgnum dea gentibus esse … tenditque fovetque*: construction?'
+  a: 'Accusative and infinitive (Chapter 42): "the goddess strives and hopes that this be the ruling power for the nations."'
+  ref: g-07
+- id: vi72-f-37
+  type: forms
+  q: '*sī quā fāta sinant*: why subjunctive? What is *quā*?'
+  a: It's inside Juno's own hope (Law of the Reported Clause, Chapter 64). After *sī*, *quā* = "in any way."
+  ref: g-07
+- id: vi72-f-38
+  type: forms
+  q: Who is the race from Trojan blood that will overturn Carthage?
+  a: 'The Romans: the Punic Wars, Hannibal, Carthage destroyed in 146 BC.'
+  ref: g-08
+- id: vi72-f-39
+  type: forms
+  q: '*multōsque per annōs errābant, āctī fātīs, maria omnia circum*: translate.'
+  a: '"And for many years they wandered, driven by the fates, around all the seas." *Circum* after its noun.'
+  ref: g-08
+- id: vi72-f-40
+  type: forms
+  q: '*Tantae mōlis erat Rōmānam condere gentem!* Translate.'
+  a: '"So great a labor it was to found the Roman people!" *Tantae mōlis*: a genitive that describes.'
+  ref: g-08
+- id: vi72-f-41
+  type: forms
+  q: Scan *Tantae mōlis erat Rōmānam condere gentem*.
+  a: '14 syllables, three spondees: *Tan-tae / mō-li-se / rat-Rō / mā-nam / con-de-re / gen-tem*: – – / – ˘ ˘ / – – / – – / – ˘ ˘ / – –.'
+  ref: g-08
+- id: vi72-f-42
+  type: forms
+  q: Where is the cut in 1.33, and why so many spondees?
+  a: 'After *erat*: *Tantae mōlis erat ‖ Rōmānam condere gentem*. Spondees are slow and heavy: a line about a huge effort sounds like one.'
+  ref: g-08
+- id: vi72-f-43
+  type: forms
+  q: Stretch out *tenuēre*.
+  a: '*Tenuērunt*, "they held." *-ēre* = *-ērunt* after a perfect stem.'
+  ref: g-09
+- id: vi72-f-44
+  type: forms
+  q: Stretch out *deum*, *superum*.
+  a: '*Deōrum*, *superōrum*: "of the gods," "of those above."'
+  ref: g-09
+- id: vi72-f-45
+  type: forms
+  q: Stretch out *mūtāstis*, *accestis*.
+  a: '*Mūtāvistis*, *accessistis*: "y''all changed," "y''all came near."'
+  ref: g-09
+- id: vi72-f-46
+  type: forms
+  q: Stretch out *sonantīs*, *omnīs*.
+  a: '*Sonantēs*, *omnēs*: accusative plural *-īs* = *-ēs*.'
+  ref: g-09
+- id: vi72-f-47
+  type: forms
+  q: Law of the Short Forms?
+  a: 'Poets shorten known forms: *-ēre* = *-ērunt*, *-um* = *-ōrum*, a squeezed perfect (*accestis*), *-īs* = *-ēs*, *dī* = *deī*. Stretch them back and read on.'
+  ref: g-09
+- id: vi72-f-48
+  type: forms
+  q: '*Vergilius Mūsam rogat cūr Iūnō tam īrāta sit.* Why *sit*?'
+  a: A tucked-in question after *rogat* (Chapter 53), present after present.
+  ref: g-11
+- id: vi72-f-49
+  type: forms
+  q: '*Tantae mōlis erat cāseum servāre!* Which line, and what changed?'
+  a: '*Aeneid* 1.33; *Rōmānam condere gentem* became *cāseum servāre*, "to keep the cheese safe."'
+  ref: g-11
+- id: vi72-f-50
+  type: forms
+  q: Why does Cornelia call the dog *pius*?
+  a: 'He brings the cheese back to Grandma instead of eating it: devotion, *pietās*, Aeneas''s word.'
+  ref: g-11
+- id: vi72-f-51
+  type: forms
+  q: '"Hold out, John, and keep yourself for better times." (Grandpa, from 1.207)'
+  a: '*Dūrā, et tē rēbus servā secundīs!*'
+  ref: g-11
+- id: vi72-f-52
+  type: forms
+  q: '*Ō sociī … ō passī graviōra*: who is called?'
+  a: '"O comrades … O you who have suffered worse": *passī* is the perfect participle of *patior*, vocative plural.'
+  ref: g-12
+- id: vi72-f-53
+  type: forms
+  q: '*neque enim ignārī sumus ante malōrum*: translate.'
+  a: '"For we are not unacquainted with troubles before now." *Malōrum*: genitive after *ignārī*.'
+  ref: g-12
+- id: vi72-f-54
+  type: forms
+  q: '*vōs et Cyclōpea saxa expertī*: what verb is missing?'
+  a: '*Estis*: "y''all have tried the Cyclops''s rocks" (Shared Verb).'
+  ref: g-12
+- id: vi72-f-55
+  type: forms
+  q: '*revocāte animōs, maestumque timōrem mittite*: translate.'
+  a: '"Call back your courage, and send away gloomy fear." Two plural commands (y''all).'
+  ref: g-12
+- id: vi72-f-56
+  type: forms
+  q: '*Forsan et haec ōlim meminisse iuvābit.* Translate.'
+  a: '"Perhaps someday it will be a pleasure to remember even this."'
+  ref: g-12
+- id: vi72-f-57
+  type: forms
+  q: '*illīc fās rēgna resurgere Trōiae*: translate.'
+  a: '"There it is right for Troy''s kingdom to rise again."'
+  ref: g-12
+- id: vi72-f-58
+  type: forms
+  q: '*cūrīsque ingentibus aeger, spem voltū simulat* (1.209): what does it add to Aeneas''s speech?'
+  a: '"Sick with huge worries, he pretends hope with his face": the leader is afraid too, and says the brave thing anyway.'
+  ref: g-12
+- id: vi72-f-59
+  type: forms
+  q: Book I in one line?
+  a: 'Hearing and saying: hellos, names, the present tense, commands, and the first two noun families in every case.'
+  ref: g-13
+- id: vi72-f-60
+  type: forms
+  q: Which book gave you *dabit*, the third noun family, and *hic*?
+  a: 'Book II, *Rēs Cotīdiānae*: all five noun families, imperfect and future, adjectives, pronouns, numbers, *possum*.'
+  ref: g-13
+- id: vi72-f-61
+  type: forms
+  q: Which book taught you to tell a story (*Urbs antīqua fuit*)?
+  a: 'Book III, *Fābulae*: perfect, pluperfect, future perfect, relatives, passive, comparison, the ablative''s jobs.'
+  ref: g-13
+- id: vi72-f-62
+  type: forms
+  q: '*quō nūmine laesō … quidve dolēns*: which book''s tools?'
+  a: 'Book IV, *Verba Agentia*: participles (untied pair, present participle), plus infinitives, reported speech, deponents.'
+  ref: g-13
+- id: vi72-f-63
+  type: forms
+  q: '*dum conderet … impulerit … sī quā fāta sinant*: which book?'
+  a: 'Book V, *Modus Subiūnctīvus*: waiting *dum*, tucked-in question, a clause inside reported thought.'
+  ref: g-13
+- id: vi72-f-64
+  type: forms
+  q: Law of the Reader?
+  a: Say it aloud (with its beat); find the verbs and wait for them; give every ending a job; pair adjectives with nouns by endings; stretch short forms, fill in shared verbs; English it, then reread in Latin order.
+  ref: g-13
+- id: vi72-f-65
+  type: forms
+  q: Say *Vergilius · Aenēās · rēgīna · impulerit · caelestibus*.
+  a: wer-GI-li-us · ai-NAY-ahs · ray-GEE-na · im-PU-le-rit · kai-LES-ti-bus.
+  ref: g-14
+- id: vi72-f-66
+  type: forms
+  q: Say *Tyriī · tenuēre · asperrima · posthabitā · Scyllaeam · Cyclōpea*.
+  a: TÜ-ri-ee · te-nu-AY-re · as-PER-ri-ma · post-HA-bi-tah · skül-LAI-am · kü-KLOH-pe-a.
+  ref: g-14
+- id: vi72-c-01
+  type: choose
+  q: '*impulerit* in 1.11 is…'
+  options:
+  - perfect subjunctive
+  - perfect indicative
+  - future perfect
+  a: perfect subjunctive
+  why: It's in a tucked-in question after *memorā*.
+  ref: g-04
+- id: vi72-c-02
+  type: choose
+  q: '*pietāte* in *īnsignem pietāte virum* is an ablative of…'
+  options:
+  - respect
+  - means
+  - accompaniment
+  a: respect
+  why: Outstanding *in what respect*? In devotion.
+  ref: g-04
+- id: vi72-c-03
+  type: choose
+  q: '*tenuēre* in 1.12 means…'
+  options:
+  - they held
+  - to hold
+  - hold! (y'all)
+  a: they held
+  why: '*-ēre* after the perfect stem *tenu-* = *-ērunt*.'
+  ref: g-06
+- id: vi72-c-04
+  type: choose
+  q: '*deum* in *rēgīna deum* is…'
+  options:
+  - genitive plural
+  - accusative singular
+  - nominative
+  a: genitive plural
+  why: '*Deum* = *deōrum*: "the queen of the gods."'
+  ref: g-04
+- id: vi72-c-05
+  type: choose
+  q: '*posthabitā … Samō* is…'
+  options:
+  - an untied pair (ablative absolute)
+  - a place where
+  - a dative of having
+  a: an untied pair (ablative absolute)
+  why: 'A noun and participle in the ablative: "with Samos held second."'
+  ref: g-07
+- id: vi72-c-06
+  type: choose
+  q: How many spondees in *Tantae mōlis erat Rōmānam condere gentem*?
+  options:
+  - three
+  - two
+  - four
+  a: three
+  why: '14 syllables: seventeen minus fourteen = three.'
+  ref: g-08
+- id: vi72-c-07
+  type: choose
+  q: '*accestis* ='
+  options:
+  - accessistis
+  - accēdite
+  - accēdētis
+  a: accessistis
+  why: 'A squeezed perfect: "y''all came near."'
+  ref: g-12
+- id: vi72-c-08
+  type: choose
+  q: '*memorā* in 1.8 is…'
+  options:
+  - a command
+  - a perfect
+  - a vocative
+  a: a command
+  why: '"Tell!", to one Muse (no *-te*).'
+  ref: g-03
+- id: vi72-e-01
+  type: error
+  q: 'Fix: "*tenuēre*: to hold."'
+  a: '*Tenuēre* = *tenuērunt*, "they held." "To hold" is *tenēre*.'
+  ref: g-10
+- id: vi72-e-02
+  type: error
+  q: 'Fix: "*Mūsa, mihi causās memorā*: the Muse remembers my causes."'
+  a: '*Memorā* is a command and *Mūsa* a vocative: "Muse, tell me the causes."'
+  ref: g-10
+- id: vi72-e-03
+  type: error
+  q: 'Fix: "*rēgīna deum*: the queen, a god."'
+  a: '*Deum* = *deōrum*: "the queen of the gods."'
+  ref: g-10
+- id: vi72-e-04
+  type: error
+  q: 'Fix: "*īnsignem pietāte virum*: a man with his piety in hand."'
+  a: '*Pietāte* is respect: "outstanding for his devotion."'
+  ref: g-10
+- id: vi72-e-05
+  type: error
+  q: 'Fix: "*Ītaliam contrā*: against Italy (in war)."'
+  a: 'Here *contrā* is "facing, opposite": Carthage faces Italy across the sea.'
+  ref: g-10

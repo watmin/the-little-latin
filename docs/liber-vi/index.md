@@ -6,8 +6,8 @@
 
 *To the Authors: Gerunds, ōrātiō oblīqua, poetry, real texts*
 
-!!! tip "In progress"
-    Chapters are arriving one by one. Below is the planned sequence, which may change as the course grows.
+!!! success "Complete"
+    All twelve chapters of Book VI are available, and with them the course as planned: six books, seventy-two chapters.
 
 Chapter numbers continue across books. **G** = grammar · **V** = vocabulary · **S** = speaking goal.
 
@@ -24,4 +24,4 @@ Chapter numbers continue across books. **G** = grammar · **V** = vocabulary · 
 | 69 | [**Caesar**](09-caesar.md) | Reading: Dē Bellō Gallicō excerpts with frames. | ✅ available |
 | 70 | [**Phaedrus et Mārtiālis**](10-phaedrus-et-martialis.md) | Reading: fables & epigrams. | ✅ available |
 | 71 | [**Cicerō et Ovidius**](11-cicero-et-ovidius.md) | Reading: letters, Metamorphoses excerpts. | ✅ available |
-| 72 | **Vergilius** | Reading: Aeneid I opening; course capstone. | coming |
+| 72 | [**Vergilius**](12-vergilius.md) | Reading: Aeneid I opening; course capstone. | ✅ available |
