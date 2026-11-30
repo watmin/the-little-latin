@@ -23,5 +23,5 @@ Chapter numbers continue across books. **G** = grammar · **V** = vocabulary · 
 | 68 | [**Ōdī et Amō**](08-odi-et-amo.md) | G: elegiac couplet; hendecasyllable; Catullus. | ✅ available |
 | 69 | [**Caesar**](09-caesar.md) | Reading: Dē Bellō Gallicō excerpts with frames. | ✅ available |
 | 70 | [**Phaedrus et Mārtiālis**](10-phaedrus-et-martialis.md) | Reading: fables & epigrams. | ✅ available |
-| 71 | **Cicerō et Ovidius** | Reading: letters, Metamorphoses excerpts. | coming |
+| 71 | [**Cicerō et Ovidius**](11-cicero-et-ovidius.md) | Reading: letters, Metamorphoses excerpts. | ✅ available |
 | 72 | **Vergilius** | Reading: Aeneid I opening; course capstone. | coming |

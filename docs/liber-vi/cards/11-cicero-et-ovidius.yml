@@ -1,0 +1,504 @@
+book: vi
+ch: 71
+page: liber-vi/11-cicero-et-ovidius.md
+cards:
+- id: vi71-v-tullius-terentiae-suae-s
+  type: vocab
+  la: Tullius Terentiae suae salūtem dīcit
+  en: Tullius sends greetings to his Terentia (Cicero's usual heading; *s. d.*)
+  ref: g-02
+- id: vi71-v-si-vales-bene-est-ego-va
+  type: vocab
+  la: Sī valēs, bene est; ego valeō
+  en: If you're well, good; I'm well (Cicero, *Letters to Friends* 14.8)
+  ref: g-02
+- id: vi71-v-epistula-epistulae
+  type: vocab
+  la: epistula, epistulae
+  en: f. letter
+  ref: g-01
+- id: vi71-v-valetudo-valetudinis
+  type: vocab
+  la: valētūdō, valētūdinis
+  en: f. health (good or bad)
+  ref: g-03
+- id: vi71-v-negotium-negotii
+  type: vocab
+  la: negōtium, negōtiī
+  en: n. business, trouble
+  ref: g-03
+- id: vi71-v-adficio-adficere-adfeci-
+  type: vocab
+  la: adficiō, adficere, adfēcī, adfectum
+  en: affect; *quō modō sim adfectus*, how I am doing
+  ref: g-03
+- id: vi71-v-forma-formae
+  type: vocab
+  la: fōrma, fōrmae
+  en: f. shape, form
+  ref: g-07
+- id: vi71-v-animus-animi
+  type: vocab
+  la: animus, animī
+  en: m. mind, spirit
+  ref: g-08
+- id: vi71-v-adspiro-adspirare-adspir
+  type: vocab
+  la: adspīrō, adspīrāre, adspīrāvī, adspīrātum
+  en: breathe on, inspire
+  ref: g-09
+- id: vi71-v-perpetuus-perpetua-perpe
+  type: vocab
+  la: perpetuus, perpetua, perpetuum
+  en: unbroken, continuous
+  ref: g-09
+- id: vi71-v-numen-numinis
+  type: vocab
+  la: nūmen, nūminis
+  en: n. divine power, godhead
+  ref: g-11
+- id: vi71-v-torpor-torporis
+  type: vocab
+  la: torpor, torporis
+  en: m. numbness
+  ref: g-12
+- id: vi71-v-cingo-cingere-cinxi-cinc
+  type: vocab
+  la: cingō, cingere, cīnxī, cīnctum
+  en: wrap around, gird
+  ref: g-12
+- id: vi71-v-ramus-rami
+  type: vocab
+  la: rāmus, rāmī
+  en: m. branch
+  ref: g-12
+- id: vi71-v-frons-frondis
+  type: vocab
+  la: frōns, frondis
+  en: f. leaf, foliage
+  ref: g-12
+- id: vi71-v-cresco-crescere-crevi-cr
+  type: vocab
+  la: crēscō, crēscere, crēvī, crētum
+  en: grow
+  ref: g-12
+- id: vi71-v-radix-radicis
+  type: vocab
+  la: rādīx, rādīcis
+  en: f. root
+  ref: g-12
+- id: vi71-v-haereo-haerere-haesi-hae
+  type: vocab
+  la: haereō, haerēre, haesī, haesum
+  en: stick, cling
+  ref: g-12
+- id: vi71-v-cacumen-cacuminis
+  type: vocab
+  la: cacūmen, cacūminis
+  en: n. top, treetop
+  ref: g-12
+- id: vi71-v-laurus-lauri
+  type: vocab
+  la: laurus, laurī
+  en: f. laurel tree, bay tree
+  ref: g-13
+- id: vi71-v-remaneo-remanere-remansi
+  type: vocab
+  la: remaneō, remanēre, remānsī, remānsum
+  en: stay behind, remain
+  ref: g-12
+- id: vi71-v-exigo-exigere-exegi-exac
+  type: vocab
+  la: exigō, exigere, exēgī, exāctum
+  en: finish, complete
+  ref: g-17
+- id: vi71-v-perennis-perenne
+  type: vocab
+  la: perennis, perenne
+  en: lasting, everlasting
+  ref: g-17
+- id: vi71-v-vates-vatis
+  type: vocab
+  la: vātēs, vātis
+  en: m./f. seer, poet-prophet
+  ref: g-17
+- id: vi71-f-01
+  type: forms
+  q: '*Crās Cicerōnem et Ovidium legēmus: epistulās et fōrmās mūtātās.* Translate.'
+  a: '"Tomorrow we''ll read Cicero and Ovid: letters, and changed shapes." *Mūtātās* is the perfect passive participle (Chapter 37), "changed."'
+  ref: g-01
+- id: vi71-f-02
+  type: forms
+  q: Who was Cicero, in a line?
+  a: A Roman lawyer and speaker (106–43 BC), consul in 63 BC, killed in 43 BC. *Tullius* is his family name, *Cicerō* his nickname.
+  ref: g-01
+- id: vi71-f-03
+  type: forms
+  q: Why read Cicero's letters after his speeches?
+  a: 'A speech is polished for a crowd; a letter is private, quick, ordinary Latin: how an educated Roman really wrote.'
+  ref: g-01
+- id: vi71-f-04
+  type: forms
+  q: '*Tullius Terentiae suae s. d.*: who writes to whom, and which cases?'
+  a: 'Tullius (nominative) writes to Terentia (dative): "Tullius sends greetings to his Terentia." *Suae* = "his own" (Chapter 21).'
+  ref: g-02
+- id: vi71-f-05
+  type: forms
+  q: What does *s. d.* stand for?
+  a: '*salūtem dīcit*, "says (sends) greetings," literally "says health."'
+  ref: g-02
+- id: vi71-f-06
+  type: forms
+  q: '*S. v. b. e. e. v.* spelled out?'
+  a: '*Sī valēs, bene est, ego valeō*: "If you''re well, good; I''m well."'
+  ref: g-02
+- id: vi71-f-07
+  type: forms
+  q: '*Sī aliquid habērem, quod ad tē scrīberem, facerem id et plūribus verbīs et saepius.* Translate.'
+  a: '"If I had anything to write to you, I''d do it with more words and more often." A not-really if (Chapter 57): he has nothing to say.'
+  ref: g-03
+- id: vi71-f-08
+  type: forms
+  q: '*nunc quae sint negōtia vidēs*: why *sint*?'
+  a: 'Indirect question (Chapter 53): "now you see what the business is."'
+  ref: g-03
+- id: vi71-f-09
+  type: forms
+  q: '*quō modō sim adfectus*: what does it mean, and what construction?'
+  a: '"How I am doing," literally "how I have been affected": an indirect question with the perfect subjunctive passive.'
+  ref: g-03
+- id: vi71-f-10
+  type: forms
+  q: '*Tū fac ut tuam et Tulliae valētūdinem cūrēs.* Translate.'
+  a: '"You, see to it that you look after your health and Tullia''s." *Fac ut* + subjunctive: indirect command (Chapter 56). *Tulliae* is a genitive.'
+  ref: g-03
+- id: vi71-f-11
+  type: forms
+  q: What is the shape of a Roman letter, using 14.17?
+  a: Heading (who to whom, *s. d.*) → health wish → news → order about health → *Valē*.
+  ref: g-04
+- id: vi71-f-12
+  type: forms
+  q: '*Terentiae* in the heading, *Tulliae* in the last line: same ending, same case?'
+  a: No. *Terentiae* is the dative ("to Terentia"); *Tulliae* is the genitive ("Tullia's").
+  ref: g-04
+- id: vi71-f-13
+  type: forms
+  q: '*Valētūdinem tuam velim cūrēs dīligentissimē.* Why no *ut*?'
+  a: 'After *velim* ("I''d like," Chapter 50) the subjunctive stands alone: "I''d like you to look after your health most carefully."'
+  ref: g-05
+- id: vi71-f-14
+  type: forms
+  q: '*mihi scrīptum et nūntiātum est tē … incidisse*: construction?'
+  a: 'Accusative and infinitive after a passive verb of telling: "it has been written and reported to me that you fell…" *In febrim* = "into a fever."'
+  ref: g-05
+- id: vi71-f-15
+  type: forms
+  q: '*Quod celeriter mē fēcistī dē Caesaris litterīs certiōrem, fēcistī mihi grātum.* Translate.'
+  a: '"That you quickly informed me about Caesar''s letter was a kindness to me." *Mē certiōrem fēcistī* = "you informed me."'
+  ref: g-05
+- id: vi71-f-16
+  type: forms
+  q: '*sī quid acciderit novī, faciēs ut sciam*: parse the little words.'
+  a: '*Sī quid* = "if anything"; *novī* = "of new" (Law of the Part); *acciderit* future perfect; *faciēs ut sciam* = "you''ll see to it that I know."'
+  ref: g-05
+- id: vi71-f-17
+  type: forms
+  q: '*Omnia ā tē data mihi putābō, sī tē valentem vīderō.* Translate, and find the dropped infinitive.'
+  a: '"I''ll count everything as given to me by you, if I see you well." *Data (esse)*: accusative and infinitive with *esse* left out.'
+  ref: g-06
+- id: vi71-f-18
+  type: forms
+  q: '*quem ad tē mīseram*: who is *quem*, and what tense is *mīseram*?'
+  a: '*Quem* = Menander; *mīseram* is the pluperfect: "whom I had sent to you."'
+  ref: g-06
+- id: vi71-f-19
+  type: forms
+  q: '*Cūrā, sī mē dīligis, ut valeās et … ad nōs veniās.* How many commands?'
+  a: 'Two, both after *Cūrā … ut*: "be well" and "come to us." *Sī mē dīligis* = "if you love me," used as "please."'
+  ref: g-06
+- id: vi71-f-20
+  type: forms
+  q: The Law of the Letter?
+  a: 'A letter has a frame: sender (nominative) + receiver (dative) + *s. d.*; usually the health wish; the news; then *Cūrā ut valeās* / *fac ut … cūrēs* and *Valē*. Find the frame first.'
+  ref: g-06
+- id: vi71-f-21
+  type: forms
+  q: Who was Ovid?
+  a: Publius Ovidius Nāsō (43 BC–about AD 17), born at Sulmo; exiled by Augustus to Tomis in AD 8. His *Metamorphōsēs* tells stories of changes of shape.
+  ref: g-07
+- id: vi71-f-22
+  type: forms
+  q: Ovid's own Latin for "metamorphoses" in line 1?
+  a: '*Mūtātās fōrmās*, "changed shapes."'
+  ref: g-07
+- id: vi71-f-23
+  type: forms
+  q: '*fert animus … dīcere*: who carries what?'
+  a: '*Animus* is the subject, *fert* is *ferō*: "my mind carries (me)" = "I feel moved to tell of."'
+  ref: g-08
+- id: vi71-f-24
+  type: forms
+  q: '*In nova fert animus mūtātās dīcere fōrmās corpora.* Translate.'
+  a: '"My mind carries me to tell of shapes changed into new bodies." *In nova … corpora* is a split pair stretched across two lines.'
+  ref: g-08
+- id: vi71-f-25
+  type: forms
+  q: How many syllables in *In nova fert animus mūtātās dīcere fōrmās*, and how many spondees?
+  a: Fifteen syllables, so two spondees (feet 3 and 4).
+  ref: g-08
+- id: vi71-f-26
+  type: forms
+  q: Scansion of Ovid *Met.* 1.1?
+  a: '*In-no-va / fer-ta-ni / mus-mū / tā-tās / dī-ce-re / fōr-mās*: – ˘ ˘ / – ˘ ˘ / – – / – – / – ˘ ˘ / – –'
+  ref: g-08
+- id: vi71-f-27
+  type: forms
+  q: Where is the cut in Ovid *Met.* 1.1?
+  a: 'After *animus*: *In nova fert animus ‖ mūtātās dīcere fōrmās* (the long of the third foot).'
+  ref: g-08
+- id: vi71-f-28
+  type: forms
+  q: '*dī, coeptīs … adspīrāte meīs*: who is addressed, and what do they do?'
+  a: The gods (vocative plural *dī*); *adspīrāte* is the plural command, "y'all breathe on my undertakings." *Coeptīs meīs* is dative after a compound verb.
+  ref: g-09
+- id: vi71-f-29
+  type: forms
+  q: '*mūtāstis*?'
+  a: 'A shortened *mūtāvistis*, "you (y''all) changed": the same shortening as *agitāsse*.'
+  ref: g-09
+- id: vi71-f-30
+  type: forms
+  q: '*prīmaque ab orīgine mundī ad mea perpetuum dēdūcite tempora carmen!* Translate.'
+  a: '"And from the very first beginning of the world bring an unbroken song down to my own times!" *Dēdūcite* is the plural command.'
+  ref: g-09
+- id: vi71-f-31
+  type: forms
+  q: The Law of the Prayer?
+  a: 'A prayer has a call (vocative: *dī*, *pater*, *laure*), a command (imperative; plural = y''all), and a reason (a *nam* or *sī* clause).'
+  ref: g-10
+- id: vi71-f-32
+  type: forms
+  q: '*Fer, pater, opem!* Translate and name the call and the command.'
+  a: '"Father, bring help!" Call: *pater* (vocative). Command: *fer*, short imperative of *ferō*. *Opem* = "help."'
+  ref: g-11
+- id: vi71-f-33
+  type: forms
+  q: '*sī flūmina nūmen habētis*: who and how many?'
+  a: '"If you rivers have divine power": *flūmina* vocative plural, *habētis* plural.'
+  ref: g-11
+- id: vi71-f-34
+  type: forms
+  q: '*quā nimium placuī, mūtandō perde figūram!* Translate; what is *mūtandō*?'
+  a: '"Destroy, by changing, the shape by which I pleased too much!" *Mūtandō* is the gerund in the ablative, "by changing."'
+  ref: g-11
+- id: vi71-f-35
+  type: forms
+  q: '*Vix prece fīnītā torpor gravis occupat artūs.* Translate, and name the opening construction.'
+  a: '"Hardly was her prayer ended when a heavy numbness seizes her limbs." *Prece fīnītā* is an ablative absolute.'
+  ref: g-12
+- id: vi71-f-36
+  type: forms
+  q: '*mollia cingūntur tenuī praecordia librō.* Translate.'
+  a: '"Her soft chest is wrapped in thin bark." *Cingūntur* is passive; *tenuī librō* is ablative of means. *Librō* has a short *i* (bark), not *līber* "free."'
+  ref: g-12
+- id: vi71-f-37
+  type: forms
+  q: '*in frondem crīnēs, in rāmōs bracchia crēscunt*: translate, and name the Law.'
+  a: '"Her hair grows into leaves, her arms into branches." The Law of Into: *in* + accusative = into. *Crēscunt* serves both halves.'
+  ref: g-12
+- id: vi71-f-38
+  type: forms
+  q: '*pēs modo tam vēlōx pigrīs rādīcibus haeret.* Translate.'
+  a: '"The foot, so swift just now, clings with sluggish roots."'
+  ref: g-12
+- id: vi71-f-39
+  type: forms
+  q: '*ōra cacūmen habet*: which is the subject, and why?'
+  a: '*Cacūmen*: *habet* is singular, and neuter plural *ōra* would take a plural verb. "A treetop has her face."'
+  ref: g-12
+- id: vi71-f-40
+  type: forms
+  q: The Law of Into?
+  a: When Ovid says what something turns into, he uses *in* + accusative (*in nova corpora*, *in frondem*, *in rāmōs*). With the ablative, *in* would only say where.
+  ref: g-12
+- id: vi71-f-41
+  type: forms
+  q: '*cui deus "at, quoniam coniūnx mea nōn potes esse…"*: what is *cui*?'
+  a: 'Chapter 69''s pointing-back relative: "to her (Daphne) the god (says)…"'
+  ref: g-13
+- id: vi71-f-42
+  type: forms
+  q: '*arbor eris certē … mea!* Translate.'
+  a: '"You will certainly be my tree." *Eris* is the future of *sum*.'
+  ref: g-13
+- id: vi71-f-43
+  type: forms
+  q: '*semper habēbunt tē coma, tē citharae, tē nostrae, laure, pharetrae.* Subject, object, vocative?'
+  a: 'Subject: *coma, citharae, pharetrae*. Object: *tē* (three times). Vocative: *laure*, "O laurel!"'
+  ref: g-13
+- id: vi71-f-44
+  type: forms
+  q: '*factīs modo laurea rāmīs adnuit utque caput vīsa est agitāsse cacūmen.* Translate.'
+  a: '"The laurel, its branches just made, nodded, and seemed to have shaken its treetop like a head." *Agitāsse* = *agitāvisse*.'
+  ref: g-13
+- id: vi71-f-45
+  type: forms
+  q: Tell Daphne's change in three Latin sentences.
+  a: 'For example: *Daphnē, quae Apollinem fugit, patrem rogat. Pater eam in arborem mūtat. Apollō laurum amat.*'
+  ref: g-14
+- id: vi71-f-46
+  type: forms
+  q: What did Quintus borrow from Cicero 14.17 in the Lectiō?
+  a: '*Sī plūs cāseī habērem, nōn scrīberem* (not-really if) and *Nunc tū fac ut cāseum mittās* (*fac ut* + subjunctive).'
+  ref: g-16
+- id: vi71-f-47
+  type: forms
+  q: '*Dummodo nē canis arcam aperiat*: why *nē* with the subjunctive?'
+  a: 'The proviso (*dummodo*): "provided that the dog doesn''t open the chest."'
+  ref: g-16
+- id: vi71-f-48
+  type: forms
+  q: '*Iamque opus exēgī, quod nec Iovis īra nec ignis nec poterit ferrum nec edāx abolēre vetustās.* What are the four enemies?'
+  a: 'Jupiter''s anger, fire, the sword, devouring age: "neither … nor … nor." *Poterit* is the future of *possum*.'
+  ref: g-17
+- id: vi71-f-49
+  type: forms
+  q: '*Cum volet, illa diēs … fīniat*: why *fīniat*?'
+  a: 'Jussive subjunctive: "let it end." *Illa diēs* is the day of his death.'
+  ref: g-17
+- id: vi71-f-50
+  type: forms
+  q: '*parte … meliōre meī super alta perennis astra ferar.* Translate; what is *ferar*?'
+  a: '"In my better part I shall be carried, lasting, above the high stars." *Ferar* is the future passive of *ferō*.'
+  ref: g-17
+- id: vi71-f-51
+  type: forms
+  q: '*ōre legar populī*: translate, and what does *ōre* add?'
+  a: '"I shall be read by the mouth of the people." *Ōre* ("mouth," long *ō*): to a Roman, reading was saying aloud.'
+  ref: g-17
+- id: vi71-f-52
+  type: forms
+  q: '*siquid habent vērī vātum praesāgia, vīvam.* Translate.'
+  a: '"If the prophecies of poets have anything of truth, I shall live." *Siquid* = *sī quid*; *vērī* is a genitive after *quid*.'
+  ref: g-17
+- id: vi71-f-53
+  type: forms
+  q: Pronounce *Cicerō, epistula, valētūdinem, Tīrō*.
+  a: KI-ke-roh · e-PIS-tu-la · wa-lay-TOO-di-nem · TEE-roh
+  ref: g-18
+- id: vi71-f-54
+  type: forms
+  q: Pronounce *Ovidius, mūtātās, adspīrāte, Daphnē*.
+  a: o-WI-di-us · moo-TAH-tahs · ad-spee-RAH-te · DAF-nay
+  ref: g-18
+- id: vi71-c-01
+  type: choose
+  q: '*Mūtātās fōrmās*: what are the shapes?'
+  options:
+  - changed
+  - changing
+  - about to change
+  a: changed
+  why: '*Mūtātās* is the perfect passive participle: "changed" (Chapter 37).'
+  ref: g-01
+- id: vi71-c-02
+  type: choose
+  q: In *Tullius Terentiae suae s. d.*, what case is *Terentiae*?
+  options:
+  - dative
+  - genitive
+  - vocative
+  a: dative
+  why: '*Salūtem dīcit* means "says greetings to": "to Terentia."'
+  ref: g-02
+- id: vi71-c-03
+  type: choose
+  q: '*Sī aliquid habērem, quod ad tē scrīberem, facerem…*: which "if"?'
+  options:
+  - not-really (contrary to fact)
+  - plain "if" (true)
+  - future more vivid
+  a: not-really (contrary to fact)
+  why: 'Imperfect subjunctive in both parts: he has nothing to write.'
+  ref: g-03
+- id: vi71-c-04
+  type: choose
+  q: '*In nova … corpora*: what does *in* + accusative say?'
+  options:
+  - into
+  - in (where)
+  - against
+  a: into
+  why: 'The Law of Into: *in nova corpora* = "into new bodies."'
+  ref: g-08
+- id: vi71-c-05
+  type: choose
+  q: '*Adspīrāte*: how many are addressed?'
+  options:
+  - several (y'all)
+  - one
+  - none
+  a: several (y'all)
+  why: '*-te* is the plural command; Ovid calls on the gods.'
+  ref: g-09
+- id: vi71-c-06
+  type: choose
+  q: '*Librō* in *tenuī librō*: which word?'
+  options:
+  - bark (short *i*)
+  - free (long *ī*)
+  - scales
+  a: bark (short *i*)
+  why: '*Liber, librī* "bark, book" has a short *i*; *līber* "free" has a long *ī*.'
+  ref: g-12
+- id: vi71-c-07
+  type: choose
+  q: '*Laure* in *tē … laure*: which case?'
+  options:
+  - vocative
+  - genitive
+  - ablative
+  a: vocative
+  why: 'Apollo is speaking to the laurel: "O laurel!"'
+  ref: g-13
+- id: vi71-c-08
+  type: choose
+  q: '*Fīniat* in *incertī spatium mihi fīniat aevī*: which use?'
+  options:
+  - jussive ("let it end")
+  - indirect question
+  - purpose
+  a: jussive ("let it end")
+  why: Chapter 49's jussive subjunctive.
+  ref: g-17
+- id: vi71-e-01
+  type: error
+  q: 'Fix: "*mūtātās fōrmās*: shapes that are changing."'
+  a: '*Mūtātās* is perfect: "shapes that have been changed." Present would be *mūtantēs*.'
+  ref: g-15
+- id: vi71-e-02
+  type: error
+  q: 'Fix: "*in nova corpora*: in new bodies, sitting still."'
+  a: '*In* + accusative is "into": "into new bodies."'
+  ref: g-15
+- id: vi71-e-03
+  type: error
+  q: 'Fix: "*adspīrāte*: one god, please breathe."'
+  a: '*-te* is the plural: "y''all breathe." One god would be *adspīrā*.'
+  ref: g-15
+- id: vi71-e-04
+  type: error
+  q: 'Fix: "*Terentiae* is the genitive, so ''Terentia''s Tullius''."'
+  a: '*Terentiae* is the dative after *salūtem dīcit*: "to Terentia."'
+  ref: g-15
+- id: vi71-e-05
+  type: error
+  q: 'Fix: "*Sī valēs, bene est*: if you are strong, it is good."'
+  a: 'In a letter, *valeō* means "be well": "if you''re well, good."'
+  ref: g-15
+- id: vi71-e-06
+  type: error
+  q: 'Fix: "*librō*: free."'
+  a: '*Librō* is from *liber, librī*, "bark," with a short *i*; *līber* "free" has a long *ī*.'
+  ref: g-12
