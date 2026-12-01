@@ -6,8 +6,8 @@
 
 *Daily Things: More nouns, past and future*
 
-!!! info "Coming soon"
-    This book hasn't been written yet. Below is the planned sequence of chapters, which may change as the course grows.
+!!! success "Complete"
+    All twelve chapters of Book II are available.
 
 Chapter numbers continue across books. **G** = grammar · **V** = vocabulary · **S** = speaking goal.
 

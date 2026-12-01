@@ -6,8 +6,8 @@
 
 *The Subjunctive: Wishes, purposes, reported thought*
 
-!!! tip "In progress"
-    Chapters are arriving one by one. Below is the planned sequence, which may change as the course grows.
+!!! success "Complete"
+    All twelve chapters of Book V are available.
 
 Chapter numbers continue across books. **G** = grammar · **V** = vocabulary · **S** = speaking goal.
 
